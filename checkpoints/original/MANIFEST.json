@@ -1,0 +1,12 @@
+{
+  "checkpoint_id": "orig-ppo_avoid_dr-final",
+  "file": "ppo_avoid_dr_final.zip",
+  "source_path": "runs/ppo_avoid_dr/final.zip",
+  "identical_copies": ["baselines/v2.2/ppo_final.zip"],
+  "sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+  "framework": "stable-baselines3 2.9.2 PPO MlpPolicy",
+  "num_timesteps": 5001216,
+  "trained_in": "synthetic 2D AvoidEnvDR (avoid_env_dr.py), train_dr.py",
+  "copied": "2026-11-04",
+  "policy": "IMMUTABLE. Never edit, overwrite or patch in place. Candidates go to checkpoints/candidates/."
+}

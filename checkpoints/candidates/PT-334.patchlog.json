@@ -1,0 +1,88 @@
+{
+  "patch_id": "PT-334",
+  "parent": "C:\\drone_test\\runs\\ppo_avoid_dr\\final.zip",
+  "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+  "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-334.zip",
+  "candidate_sha256": "4d57ac4ba51580fa44eeb08f1660c4081759a5ec31dd1b0d90a70bda56c2f08f",
+  "created": "2026-11-04 17:57:59",
+  "n_changed": 8,
+  "actor_params": 21892,
+  "pct_actor_changed": 0.03654302941713868,
+  "diagnostic_id": "DX-001",
+  "hypothesis": "RANDOM CONTROL family B: units [87, 10, 125, 49]",
+  "gradient_free": true,
+  "edits": [
+    {
+      "tensor": "action_net.weight",
+      "index": [
+        0,
+        87
+      ],
+      "old_value": -0.045561283826828,
+      "new_value": -0.022780641913414
+    },
+    {
+      "tensor": "action_net.weight",
+      "index": [
+        1,
+        87
+      ],
+      "old_value": 0.15747424960136414,
+      "new_value": 0.07873712480068207
+    },
+    {
+      "tensor": "action_net.weight",
+      "index": [
+        0,
+        10
+      ],
+      "old_value": 0.11520222574472427,
+      "new_value": 0.05760111287236214
+    },
+    {
+      "tensor": "action_net.weight",
+      "index": [
+        1,
+        10
+      ],
+      "old_value": -0.08877622336149216,
+      "new_value": -0.04438811168074608
+    },
+    {
+      "tensor": "action_net.weight",
+      "index": [
+        0,
+        125
+      ],
+      "old_value": -0.14709819853305817,
+      "new_value": -0.07354909926652908
+    },
+    {
+      "tensor": "action_net.weight",
+      "index": [
+        1,
+        125
+      ],
+      "old_value": 0.1402844339609146,
+      "new_value": 0.0701422169804573
+    },
+    {
+      "tensor": "action_net.weight",
+      "index": [
+        0,
+        49
+      ],
+      "old_value": -0.1902497559785843,
+      "new_value": -0.09512487798929214
+    },
+    {
+      "tensor": "action_net.weight",
+      "index": [
+        1,
+        49
+      ],
+      "old_value": 0.15320135653018951,
+      "new_value": 0.07660067826509476
+    }
+  ]
+}

@@ -1,0 +1,878 @@
+{
+  "candidates": {
+    "PT-201": {
+      "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-201.zip",
+      "candidate_sha256": "ba7a4951cba456b3c0828c4ac906a251491ec7cd626d6587cb960dab7c4d15b0",
+      "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+      "n_changed": 4,
+      "diagnostic_id": "DX-001",
+      "status": "rejected",
+      "history": [
+        {
+          "t": "2026-11-04 17:57:53",
+          "status": "candidate"
+        },
+        {
+          "t": "2026-11-04 20:33:27",
+          "status": "rejected",
+          "reason": "E4 gate: G1=True G2=True G3=False G4=False"
+        }
+      ]
+    },
+    "PT-202": {
+      "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-202.zip",
+      "candidate_sha256": "87aa5aa56adf09b91be32dadd4b5bd447acd05473988f3f60d5e28ef13f915c1",
+      "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+      "n_changed": 4,
+      "diagnostic_id": "DX-001",
+      "status": "rejected",
+      "history": [
+        {
+          "t": "2026-11-04 17:57:53",
+          "status": "candidate"
+        },
+        {
+          "t": "2026-11-04 20:33:27",
+          "status": "rejected",
+          "reason": "E4 gate: G1=True G2=True G3=False G4=True"
+        }
+      ]
+    },
+    "PT-203": {
+      "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-203.zip",
+      "candidate_sha256": "3f729a1b9a1196eb1f280b73e6ffe245b97b7e7b58c0f567e1d9d61557ebd483",
+      "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+      "n_changed": 4,
+      "diagnostic_id": "DX-001",
+      "status": "rejected",
+      "history": [
+        {
+          "t": "2026-11-04 17:57:53",
+          "status": "candidate"
+        },
+        {
+          "t": "2026-11-04 20:33:27",
+          "status": "rejected",
+          "reason": "E4 gate: G1=True G2=True G3=False G4=False"
+        }
+      ]
+    },
+    "PT-204": {
+      "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-204.zip",
+      "candidate_sha256": "a99f439105ef662c28d0d0271b63bce9809830763509e5aba320a0fdaf1278d0",
+      "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+      "n_changed": 3,
+      "diagnostic_id": "DX-001",
+      "status": "rejected",
+      "history": [
+        {
+          "t": "2026-11-04 17:57:53",
+          "status": "candidate"
+        },
+        {
+          "t": "2026-11-04 20:33:27",
+          "status": "rejected",
+          "reason": "E4 gate: G1=True G2=True G3=False G4=True"
+        }
+      ]
+    },
+    "PT-205": {
+      "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-205.zip",
+      "candidate_sha256": "06c2bcb497b8e50474376774d1ce7b8a19e4a4d8e2794ee5939526c0d92cda4d",
+      "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+      "n_changed": 8,
+      "diagnostic_id": "DX-001",
+      "status": "rejected",
+      "history": [
+        {
+          "t": "2026-11-04 17:57:54",
+          "status": "candidate"
+        },
+        {
+          "t": "2026-11-04 20:33:27",
+          "status": "rejected",
+          "reason": "E4 gate: G1=True G2=True G3=False G4=False"
+        }
+      ]
+    },
+    "PT-206": {
+      "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-206.zip",
+      "candidate_sha256": "59fdd554dccb8e4d2274b97d7ed6d23e7874c01bdcf9f71aca7f7278b8885a8f",
+      "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+      "n_changed": 4,
+      "diagnostic_id": "DX-001",
+      "status": "rejected",
+      "history": [
+        {
+          "t": "2026-11-04 17:57:54",
+          "status": "candidate"
+        },
+        {
+          "t": "2026-11-04 20:33:27",
+          "status": "rejected",
+          "reason": "E4 gate: G1=True G2=False G3=False G4=False"
+        }
+      ]
+    },
+    "PT-301": {
+      "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-301.zip",
+      "candidate_sha256": "f7174ae9d0cc7d5f39a5d33f4f8920de9235f1f0b49207ef4d3ec0a82b996f9c",
+      "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+      "n_changed": 4,
+      "diagnostic_id": "DX-001",
+      "status": "rejected",
+      "history": [
+        {
+          "t": "2026-11-04 17:57:54",
+          "status": "candidate"
+        },
+        {
+          "t": "2026-11-04 20:33:27",
+          "status": "rejected",
+          "reason": "random control (never eligible)"
+        }
+      ]
+    },
+    "PT-302": {
+      "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-302.zip",
+      "candidate_sha256": "7642dbc60933babeae88095fb9bb823b229c2e6f186e9369e661535467ab29e3",
+      "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+      "n_changed": 4,
+      "diagnostic_id": "DX-001",
+      "status": "rejected",
+      "history": [
+        {
+          "t": "2026-11-04 17:57:54",
+          "status": "candidate"
+        },
+        {
+          "t": "2026-11-04 20:33:27",
+          "status": "rejected",
+          "reason": "random control (never eligible)"
+        }
+      ]
+    },
+    "PT-303": {
+      "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-303.zip",
+      "candidate_sha256": "3fcc547ab368571dba42510aeb05b0d55104e77cb3e9b8e54526585012640cd0",
+      "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+      "n_changed": 4,
+      "diagnostic_id": "DX-001",
+      "status": "rejected",
+      "history": [
+        {
+          "t": "2026-11-04 17:57:54",
+          "status": "candidate"
+        },
+        {
+          "t": "2026-11-04 20:33:27",
+          "status": "rejected",
+          "reason": "random control (never eligible)"
+        }
+      ]
+    },
+    "PT-304": {
+      "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-304.zip",
+      "candidate_sha256": "3f076d7a07ac8962fac142bc79652ae1ebbe212ab7fd02da5efb614818937b23",
+      "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+      "n_changed": 4,
+      "diagnostic_id": "DX-001",
+      "status": "rejected",
+      "history": [
+        {
+          "t": "2026-11-04 17:57:54",
+          "status": "candidate"
+        },
+        {
+          "t": "2026-11-04 20:33:27",
+          "status": "rejected",
+          "reason": "random control (never eligible)"
+        }
+      ]
+    },
+    "PT-305": {
+      "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-305.zip",
+      "candidate_sha256": "81d32540e4e6bbd4b28b9fc1b2cd058ddedd61170d9a0593163397f4826da2ad",
+      "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+      "n_changed": 4,
+      "diagnostic_id": "DX-001",
+      "status": "rejected",
+      "history": [
+        {
+          "t": "2026-11-04 17:57:55",
+          "status": "candidate"
+        },
+        {
+          "t": "2026-11-04 20:33:27",
+          "status": "rejected",
+          "reason": "random control (never eligible)"
+        }
+      ]
+    },
+    "PT-306": {
+      "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-306.zip",
+      "candidate_sha256": "ef7cd06c75b563c1f6d3172f02f3addef2217082a04b50fd9b9089b1b8845c49",
+      "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+      "n_changed": 4,
+      "diagnostic_id": "DX-001",
+      "status": "rejected",
+      "history": [
+        {
+          "t": "2026-11-04 17:57:55",
+          "status": "candidate"
+        },
+        {
+          "t": "2026-11-04 20:33:27",
+          "status": "rejected",
+          "reason": "random control (never eligible)"
+        }
+      ]
+    },
+    "PT-307": {
+      "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-307.zip",
+      "candidate_sha256": "c73b13d1de88c74b4ac51641c70c87a9f364c1d6738b87ede32b3fc9b4f56c57",
+      "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+      "n_changed": 4,
+      "diagnostic_id": "DX-001",
+      "status": "rejected",
+      "history": [
+        {
+          "t": "2026-11-04 17:57:55",
+          "status": "candidate"
+        },
+        {
+          "t": "2026-11-04 20:33:27",
+          "status": "rejected",
+          "reason": "random control (never eligible)"
+        }
+      ]
+    },
+    "PT-308": {
+      "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-308.zip",
+      "candidate_sha256": "e72ccbe32a4739d6a0c51d93a0d85dc0febdd855906035d3bf2013a2c4b62500",
+      "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+      "n_changed": 4,
+      "diagnostic_id": "DX-001",
+      "status": "rejected",
+      "history": [
+        {
+          "t": "2026-11-04 17:57:55",
+          "status": "candidate"
+        },
+        {
+          "t": "2026-11-04 20:33:27",
+          "status": "rejected",
+          "reason": "random control (never eligible)"
+        }
+      ]
+    },
+    "PT-309": {
+      "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-309.zip",
+      "candidate_sha256": "64740b77c30fd37722909212302b6901dbb2863ce4ca1cfc89908409115ec150",
+      "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+      "n_changed": 4,
+      "diagnostic_id": "DX-001",
+      "status": "rejected",
+      "history": [
+        {
+          "t": "2026-11-04 17:57:55",
+          "status": "candidate"
+        },
+        {
+          "t": "2026-11-04 20:33:27",
+          "status": "rejected",
+          "reason": "random control (never eligible)"
+        }
+      ]
+    },
+    "PT-310": {
+      "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-310.zip",
+      "candidate_sha256": "258ad053a5eb7ca118f165890579aaddf0813ccbdb70b34720f0b8ee0094738d",
+      "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+      "n_changed": 4,
+      "diagnostic_id": "DX-001",
+      "status": "rejected",
+      "history": [
+        {
+          "t": "2026-11-04 17:57:55",
+          "status": "candidate"
+        },
+        {
+          "t": "2026-11-04 20:33:28",
+          "status": "rejected",
+          "reason": "random control (never eligible)"
+        }
+      ]
+    },
+    "PT-311": {
+      "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-311.zip",
+      "candidate_sha256": "ade1d5983490bdeb5da52b02bf4be46a79cdbe39ff1100ea597578878529d645",
+      "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+      "n_changed": 4,
+      "diagnostic_id": "DX-001",
+      "status": "rejected",
+      "history": [
+        {
+          "t": "2026-11-04 17:57:56",
+          "status": "candidate"
+        },
+        {
+          "t": "2026-11-04 20:33:28",
+          "status": "rejected",
+          "reason": "random control (never eligible)"
+        }
+      ]
+    },
+    "PT-312": {
+      "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-312.zip",
+      "candidate_sha256": "8e8dfb5d814447665ea1e142a5572652d03373078e441c1e41c0eaccc595b4e9",
+      "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+      "n_changed": 4,
+      "diagnostic_id": "DX-001",
+      "status": "rejected",
+      "history": [
+        {
+          "t": "2026-11-04 17:57:56",
+          "status": "candidate"
+        },
+        {
+          "t": "2026-11-04 20:33:28",
+          "status": "rejected",
+          "reason": "random control (never eligible)"
+        }
+      ]
+    },
+    "PT-313": {
+      "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-313.zip",
+      "candidate_sha256": "fddd88b65927886830b4e4a69c9c35fa309545f3cba39e8e81f3c03156847698",
+      "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+      "n_changed": 4,
+      "diagnostic_id": "DX-001",
+      "status": "rejected",
+      "history": [
+        {
+          "t": "2026-11-04 17:57:56",
+          "status": "candidate"
+        },
+        {
+          "t": "2026-11-04 20:33:28",
+          "status": "rejected",
+          "reason": "random control (never eligible)"
+        }
+      ]
+    },
+    "PT-314": {
+      "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-314.zip",
+      "candidate_sha256": "87cfdbbc31530afdee76fed4b8f4104a0f3786602f0b2258ed421ab103eed1d3",
+      "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+      "n_changed": 4,
+      "diagnostic_id": "DX-001",
+      "status": "rejected",
+      "history": [
+        {
+          "t": "2026-11-04 17:57:56",
+          "status": "candidate"
+        },
+        {
+          "t": "2026-11-04 20:33:28",
+          "status": "rejected",
+          "reason": "random control (never eligible)"
+        }
+      ]
+    },
+    "PT-315": {
+      "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-315.zip",
+      "candidate_sha256": "4ad2e0c3b2231ca3ba688d6eb8809ddf1ca0bcb28e6275ff533dd5a89ba75b36",
+      "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+      "n_changed": 4,
+      "diagnostic_id": "DX-001",
+      "status": "rejected",
+      "history": [
+        {
+          "t": "2026-11-04 17:57:56",
+          "status": "candidate"
+        },
+        {
+          "t": "2026-11-04 20:33:28",
+          "status": "rejected",
+          "reason": "random control (never eligible)"
+        }
+      ]
+    },
+    "PT-316": {
+      "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-316.zip",
+      "candidate_sha256": "7007693cd755a26546023e869583f7e25b1acf455703c7de4c75dde0653ccca9",
+      "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+      "n_changed": 4,
+      "diagnostic_id": "DX-001",
+      "status": "rejected",
+      "history": [
+        {
+          "t": "2026-11-04 17:57:56",
+          "status": "candidate"
+        },
+        {
+          "t": "2026-11-04 20:33:28",
+          "status": "rejected",
+          "reason": "random control (never eligible)"
+        }
+      ]
+    },
+    "PT-317": {
+      "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-317.zip",
+      "candidate_sha256": "e98671b4cc5a3678eb91df373f68a0d7ccdfd005ba0c5cb0107760af1f855e3f",
+      "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+      "n_changed": 4,
+      "diagnostic_id": "DX-001",
+      "status": "rejected",
+      "history": [
+        {
+          "t": "2026-11-04 17:57:57",
+          "status": "candidate"
+        },
+        {
+          "t": "2026-11-04 20:33:28",
+          "status": "rejected",
+          "reason": "random control (never eligible)"
+        }
+      ]
+    },
+    "PT-318": {
+      "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-318.zip",
+      "candidate_sha256": "48f3ff695b9a3dc2ee40b68d6add41cc7e8602b32aa82beabe02236a2b9033f0",
+      "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+      "n_changed": 4,
+      "diagnostic_id": "DX-001",
+      "status": "rejected",
+      "history": [
+        {
+          "t": "2026-11-04 17:57:57",
+          "status": "candidate"
+        },
+        {
+          "t": "2026-11-04 20:33:28",
+          "status": "rejected",
+          "reason": "random control (never eligible)"
+        }
+      ]
+    },
+    "PT-319": {
+      "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-319.zip",
+      "candidate_sha256": "e6f46eea61382d2b37f383d57a7d448dc2ea3bde4b337edb17f6998570d6d89d",
+      "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+      "n_changed": 4,
+      "diagnostic_id": "DX-001",
+      "status": "rejected",
+      "history": [
+        {
+          "t": "2026-11-04 17:57:57",
+          "status": "candidate"
+        },
+        {
+          "t": "2026-11-04 20:33:28",
+          "status": "rejected",
+          "reason": "random control (never eligible)"
+        }
+      ]
+    },
+    "PT-320": {
+      "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-320.zip",
+      "candidate_sha256": "79e21358cfa74ae0a1727b4b20b4d43bed1dd4586cb16e7bfe9ba6134aa6ead3",
+      "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+      "n_changed": 4,
+      "diagnostic_id": "DX-001",
+      "status": "rejected",
+      "history": [
+        {
+          "t": "2026-11-04 17:57:57",
+          "status": "candidate"
+        },
+        {
+          "t": "2026-11-04 20:33:28",
+          "status": "rejected",
+          "reason": "random control (never eligible)"
+        }
+      ]
+    },
+    "PT-321": {
+      "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-321.zip",
+      "candidate_sha256": "a9891a8906b1f8ebaad7678cfe6615f1944eabe1bc7d15b11aa55b26e73e5040",
+      "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+      "n_changed": 8,
+      "diagnostic_id": "DX-001",
+      "status": "rejected",
+      "history": [
+        {
+          "t": "2026-11-04 17:57:57",
+          "status": "candidate"
+        },
+        {
+          "t": "2026-11-04 20:33:28",
+          "status": "rejected",
+          "reason": "random control (never eligible)"
+        }
+      ]
+    },
+    "PT-322": {
+      "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-322.zip",
+      "candidate_sha256": "14188ea7682c3fbd428b4cc334f675ffbbbb6399e1f03f1ee4aa2c384cb1413c",
+      "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+      "n_changed": 8,
+      "diagnostic_id": "DX-001",
+      "status": "rejected",
+      "history": [
+        {
+          "t": "2026-11-04 17:57:57",
+          "status": "candidate"
+        },
+        {
+          "t": "2026-11-04 20:33:28",
+          "status": "rejected",
+          "reason": "random control (never eligible)"
+        }
+      ]
+    },
+    "PT-323": {
+      "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-323.zip",
+      "candidate_sha256": "fd99ff91c65d688cfd563002a67f90159dbbc56bdf02044037f3dc4082e6b156",
+      "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+      "n_changed": 8,
+      "diagnostic_id": "DX-001",
+      "status": "rejected",
+      "history": [
+        {
+          "t": "2026-11-04 17:57:58",
+          "status": "candidate"
+        },
+        {
+          "t": "2026-11-04 20:33:28",
+          "status": "rejected",
+          "reason": "random control (never eligible)"
+        }
+      ]
+    },
+    "PT-324": {
+      "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-324.zip",
+      "candidate_sha256": "0533aa7f1f573e0c781d55a0d42e3e1cb3de43ecca791feea877970201a8c121",
+      "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+      "n_changed": 8,
+      "diagnostic_id": "DX-001",
+      "status": "rejected",
+      "history": [
+        {
+          "t": "2026-11-04 17:57:58",
+          "status": "candidate"
+        },
+        {
+          "t": "2026-11-04 20:33:28",
+          "status": "rejected",
+          "reason": "random control (never eligible)"
+        }
+      ]
+    },
+    "PT-325": {
+      "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-325.zip",
+      "candidate_sha256": "2ffdaf523b99acd0e8db6fcb58353ba018a393a7459e5067e9ab70a2067ead60",
+      "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+      "n_changed": 8,
+      "diagnostic_id": "DX-001",
+      "status": "rejected",
+      "history": [
+        {
+          "t": "2026-11-04 17:57:58",
+          "status": "candidate"
+        },
+        {
+          "t": "2026-11-04 20:33:28",
+          "status": "rejected",
+          "reason": "random control (never eligible)"
+        }
+      ]
+    },
+    "PT-326": {
+      "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-326.zip",
+      "candidate_sha256": "9b160b7d3e8d2aa02e71d5e7ebbe5a635c1c3397b29cff359b375875bb03b78b",
+      "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+      "n_changed": 8,
+      "diagnostic_id": "DX-001",
+      "status": "rejected",
+      "history": [
+        {
+          "t": "2026-11-04 17:57:58",
+          "status": "candidate"
+        },
+        {
+          "t": "2026-11-04 20:33:28",
+          "status": "rejected",
+          "reason": "random control (never eligible)"
+        }
+      ]
+    },
+    "PT-327": {
+      "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-327.zip",
+      "candidate_sha256": "5b0155639a222c8507ddd0259f07cdc2ba21d1fea436997ab9b9e6dad92f7352",
+      "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+      "n_changed": 8,
+      "diagnostic_id": "DX-001",
+      "status": "rejected",
+      "history": [
+        {
+          "t": "2026-11-04 17:57:58",
+          "status": "candidate"
+        },
+        {
+          "t": "2026-11-04 20:33:28",
+          "status": "rejected",
+          "reason": "random control (never eligible)"
+        }
+      ]
+    },
+    "PT-328": {
+      "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-328.zip",
+      "candidate_sha256": "cf884ad887ecff1d922a81267180b266620743977e0bfd0ce64ad8c79385cd04",
+      "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+      "n_changed": 8,
+      "diagnostic_id": "DX-001",
+      "status": "rejected",
+      "history": [
+        {
+          "t": "2026-11-04 17:57:58",
+          "status": "candidate"
+        },
+        {
+          "t": "2026-11-04 20:33:28",
+          "status": "rejected",
+          "reason": "random control (never eligible)"
+        }
+      ]
+    },
+    "PT-329": {
+      "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-329.zip",
+      "candidate_sha256": "c23fd0a7296609b39ae31ebf2523dcf3928a5500cfbf0e1c55e89d9eadb6a413",
+      "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+      "n_changed": 8,
+      "diagnostic_id": "DX-001",
+      "status": "rejected",
+      "history": [
+        {
+          "t": "2026-11-04 17:57:59",
+          "status": "candidate"
+        },
+        {
+          "t": "2026-11-04 20:33:28",
+          "status": "rejected",
+          "reason": "random control (never eligible)"
+        }
+      ]
+    },
+    "PT-330": {
+      "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-330.zip",
+      "candidate_sha256": "dddc048f5747f4cb486c90a2283eda1ae279cdc0715a941d35504ff031179e92",
+      "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+      "n_changed": 8,
+      "diagnostic_id": "DX-001",
+      "status": "rejected",
+      "history": [
+        {
+          "t": "2026-11-04 17:57:59",
+          "status": "candidate"
+        },
+        {
+          "t": "2026-11-04 20:33:28",
+          "status": "rejected",
+          "reason": "random control (never eligible)"
+        }
+      ]
+    },
+    "PT-331": {
+      "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-331.zip",
+      "candidate_sha256": "1c2a6e004e8fcf7e5fd1e395a347b8f111909e3be13f1d1f2a63e2140b9bbf7a",
+      "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+      "n_changed": 8,
+      "diagnostic_id": "DX-001",
+      "status": "rejected",
+      "history": [
+        {
+          "t": "2026-11-04 17:57:59",
+          "status": "candidate"
+        },
+        {
+          "t": "2026-11-04 20:33:28",
+          "status": "rejected",
+          "reason": "random control (never eligible)"
+        }
+      ]
+    },
+    "PT-332": {
+      "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-332.zip",
+      "candidate_sha256": "581742a95bca03df9f68b83cc3495297f38e1afa5ead7a8bea6f049fae0c09b4",
+      "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+      "n_changed": 8,
+      "diagnostic_id": "DX-001",
+      "status": "rejected",
+      "history": [
+        {
+          "t": "2026-11-04 17:57:59",
+          "status": "candidate"
+        },
+        {
+          "t": "2026-11-04 20:33:28",
+          "status": "rejected",
+          "reason": "random control (never eligible)"
+        }
+      ]
+    },
+    "PT-333": {
+      "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-333.zip",
+      "candidate_sha256": "6354880cce6a05a89810099a0e5e8398d1c432fc376997b72f3ac6e0a0992158",
+      "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+      "n_changed": 8,
+      "diagnostic_id": "DX-001",
+      "status": "rejected",
+      "history": [
+        {
+          "t": "2026-11-04 17:57:59",
+          "status": "candidate"
+        },
+        {
+          "t": "2026-11-04 20:33:28",
+          "status": "rejected",
+          "reason": "random control (never eligible)"
+        }
+      ]
+    },
+    "PT-334": {
+      "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-334.zip",
+      "candidate_sha256": "4d57ac4ba51580fa44eeb08f1660c4081759a5ec31dd1b0d90a70bda56c2f08f",
+      "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+      "n_changed": 8,
+      "diagnostic_id": "DX-001",
+      "status": "rejected",
+      "history": [
+        {
+          "t": "2026-11-04 17:57:59",
+          "status": "candidate"
+        },
+        {
+          "t": "2026-11-04 20:33:28",
+          "status": "rejected",
+          "reason": "random control (never eligible)"
+        }
+      ]
+    },
+    "PT-335": {
+      "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-335.zip",
+      "candidate_sha256": "4af27d2067bf193c2837509596b5d2f19a693509bad03cf635587b3133572275",
+      "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+      "n_changed": 8,
+      "diagnostic_id": "DX-001",
+      "status": "rejected",
+      "history": [
+        {
+          "t": "2026-11-04 17:58:00",
+          "status": "candidate"
+        },
+        {
+          "t": "2026-11-04 20:33:28",
+          "status": "rejected",
+          "reason": "random control (never eligible)"
+        }
+      ]
+    },
+    "PT-336": {
+      "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-336.zip",
+      "candidate_sha256": "9f2b7dfa636e02ad44dddf7642e03e134769a468a9f4d3f637e6cd9d03592743",
+      "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+      "n_changed": 8,
+      "diagnostic_id": "DX-001",
+      "status": "rejected",
+      "history": [
+        {
+          "t": "2026-11-04 17:58:00",
+          "status": "candidate"
+        },
+        {
+          "t": "2026-11-04 20:33:28",
+          "status": "rejected",
+          "reason": "random control (never eligible)"
+        }
+      ]
+    },
+    "PT-337": {
+      "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-337.zip",
+      "candidate_sha256": "c4ecb6015de2ea82edf7ce098b2057eedf055e6025a2ceac82b5b5e8ebb574d5",
+      "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+      "n_changed": 8,
+      "diagnostic_id": "DX-001",
+      "status": "rejected",
+      "history": [
+        {
+          "t": "2026-11-04 17:58:00",
+          "status": "candidate"
+        },
+        {
+          "t": "2026-11-04 20:33:28",
+          "status": "rejected",
+          "reason": "random control (never eligible)"
+        }
+      ]
+    },
+    "PT-338": {
+      "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-338.zip",
+      "candidate_sha256": "b8b84edece129f15e6f99b2977380280b2f9a0eab6b93e8eb1973fb864f7a173",
+      "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+      "n_changed": 8,
+      "diagnostic_id": "DX-001",
+      "status": "rejected",
+      "history": [
+        {
+          "t": "2026-11-04 17:58:00",
+          "status": "candidate"
+        },
+        {
+          "t": "2026-11-04 20:33:28",
+          "status": "rejected",
+          "reason": "random control (never eligible)"
+        }
+      ]
+    },
+    "PT-339": {
+      "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-339.zip",
+      "candidate_sha256": "4ff7239967895084402e8d77515df98a1ac992fa9e14f43066113070df2d64c4",
+      "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+      "n_changed": 8,
+      "diagnostic_id": "DX-001",
+      "status": "rejected",
+      "history": [
+        {
+          "t": "2026-11-04 17:58:00",
+          "status": "candidate"
+        },
+        {
+          "t": "2026-11-04 20:33:28",
+          "status": "rejected",
+          "reason": "random control (never eligible)"
+        }
+      ]
+    },
+    "PT-340": {
+      "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-340.zip",
+      "candidate_sha256": "e694f856e86783ac7c1d2a2ed891822fb56dc9d0b64818184d65f24aac61002b",
+      "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+      "n_changed": 8,
+      "diagnostic_id": "DX-001",
+      "status": "rejected",
+      "history": [
+        {
+          "t": "2026-11-04 17:58:00",
+          "status": "candidate"
+        },
+        {
+          "t": "2026-11-04 20:33:28",
+          "status": "rejected",
+          "reason": "random control (never eligible)"
+        }
+      ]
+    }
+  }
+}

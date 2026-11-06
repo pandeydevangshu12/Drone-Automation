@@ -1,0 +1,25 @@
+{
+  "kind": "patch",
+  "id": "PT-006",
+  "parent_checkpoint_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+  "diagnostic_id": "DX-001",
+  "hypothesis": "Layer-2 unit 31 raises forward speed near obstacles (DX-001 H1/H2); silence its yaw row only.",
+  "rationale": "Phase-2 dev-seed ablation of unit 31 improved airsim_dyn single without train regression.",
+  "gradient_free": true,
+  "edits": [
+    {
+      "tensor": "action_net.weight",
+      "index": [
+        1,
+        31
+      ],
+      "old_value": -0.06432541459798813,
+      "new_value": -0.0
+    }
+  ],
+  "expected_effect": "earlier braking under slow dynamics",
+  "regression_risks": [
+    "more timeouts",
+    "train-dynamics regressions"
+  ]
+}

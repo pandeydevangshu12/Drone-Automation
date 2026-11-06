@@ -1,0 +1,11 @@
+{
+  "model": "runs/ppo_avoid_dr/final.zip",
+  "output": "runs/ppo_airsim_finetuned",
+  "vehicle": "Drone1",
+  "goal": [10.0, 0.0],
+  "altitude": -2.0,
+  "depth_type": "planar",
+  "max_steps": 200,
+  "pilot_steps": 1024,
+  "command_duration": 60.0
+}

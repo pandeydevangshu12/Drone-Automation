@@ -1,0 +1,52 @@
+{
+  "patch_id": "PT-206",
+  "parent": "C:\\drone_test\\runs\\ppo_avoid_dr\\final.zip",
+  "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+  "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-206.zip",
+  "candidate_sha256": "59fdd554dccb8e4d2274b97d7ed6d23e7874c01bdcf9f71aca7f7278b8885a8f",
+  "created": "2026-11-04 17:57:54",
+  "n_changed": 4,
+  "actor_params": 21892,
+  "pct_actor_changed": 0.01827151470856934,
+  "diagnostic_id": "DX-001",
+  "hypothesis": "both x0.5, u83+u31: combined/graded reduction of units that raise forward speed near obstacles (DX-001)",
+  "gradient_free": true,
+  "edits": [
+    {
+      "tensor": "action_net.weight",
+      "index": [
+        0,
+        83
+      ],
+      "old_value": -0.31066617369651794,
+      "new_value": -0.15533308684825897
+    },
+    {
+      "tensor": "action_net.weight",
+      "index": [
+        1,
+        83
+      ],
+      "old_value": 0.07092767208814621,
+      "new_value": 0.035463836044073105
+    },
+    {
+      "tensor": "action_net.weight",
+      "index": [
+        0,
+        31
+      ],
+      "old_value": 0.28159859776496887,
+      "new_value": 0.14079929888248444
+    },
+    {
+      "tensor": "action_net.weight",
+      "index": [
+        1,
+        31
+      ],
+      "old_value": -0.06432541459798813,
+      "new_value": -0.032162707298994064
+    }
+  ]
+}

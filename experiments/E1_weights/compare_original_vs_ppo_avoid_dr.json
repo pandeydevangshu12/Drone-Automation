@@ -1,0 +1,205 @@
+{
+  "a": {
+    "path": "runs/ppo_avoid_dr/final.zip",
+    "sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9"
+  },
+  "b": {
+    "path": "runs/ppo_avoid_dr/final.zip",
+    "sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9"
+  },
+  "atol": 0.0,
+  "summary": {
+    "actor": {
+      "changed": 0,
+      "total": 21892,
+      "pct": 0.0
+    },
+    "critic": {
+      "changed": 0,
+      "total": 21761,
+      "pct": 0.0
+    },
+    "shared": {
+      "changed": 0,
+      "total": 0,
+      "pct": 0.0
+    }
+  },
+  "tensors": [
+    {
+      "name": "log_std",
+      "role": "actor",
+      "shape": [
+        2
+      ],
+      "numel": 2,
+      "n_changed": 0,
+      "pct_changed": 0.0,
+      "l2_diff": 0.0,
+      "rel_l2_diff": 0.0,
+      "max_abs_diff": 0.0
+    },
+    {
+      "name": "mlp_extractor.policy_net.0.weight",
+      "role": "actor",
+      "shape": [
+        128,
+        39
+      ],
+      "numel": 4992,
+      "n_changed": 0,
+      "pct_changed": 0.0,
+      "l2_diff": 0.0,
+      "rel_l2_diff": 0.0,
+      "max_abs_diff": 0.0
+    },
+    {
+      "name": "mlp_extractor.policy_net.0.bias",
+      "role": "actor",
+      "shape": [
+        128
+      ],
+      "numel": 128,
+      "n_changed": 0,
+      "pct_changed": 0.0,
+      "l2_diff": 0.0,
+      "rel_l2_diff": 0.0,
+      "max_abs_diff": 0.0
+    },
+    {
+      "name": "mlp_extractor.policy_net.2.weight",
+      "role": "actor",
+      "shape": [
+        128,
+        128
+      ],
+      "numel": 16384,
+      "n_changed": 0,
+      "pct_changed": 0.0,
+      "l2_diff": 0.0,
+      "rel_l2_diff": 0.0,
+      "max_abs_diff": 0.0
+    },
+    {
+      "name": "mlp_extractor.policy_net.2.bias",
+      "role": "actor",
+      "shape": [
+        128
+      ],
+      "numel": 128,
+      "n_changed": 0,
+      "pct_changed": 0.0,
+      "l2_diff": 0.0,
+      "rel_l2_diff": 0.0,
+      "max_abs_diff": 0.0
+    },
+    {
+      "name": "mlp_extractor.value_net.0.weight",
+      "role": "critic",
+      "shape": [
+        128,
+        39
+      ],
+      "numel": 4992,
+      "n_changed": 0,
+      "pct_changed": 0.0,
+      "l2_diff": 0.0,
+      "rel_l2_diff": 0.0,
+      "max_abs_diff": 0.0
+    },
+    {
+      "name": "mlp_extractor.value_net.0.bias",
+      "role": "critic",
+      "shape": [
+        128
+      ],
+      "numel": 128,
+      "n_changed": 0,
+      "pct_changed": 0.0,
+      "l2_diff": 0.0,
+      "rel_l2_diff": 0.0,
+      "max_abs_diff": 0.0
+    },
+    {
+      "name": "mlp_extractor.value_net.2.weight",
+      "role": "critic",
+      "shape": [
+        128,
+        128
+      ],
+      "numel": 16384,
+      "n_changed": 0,
+      "pct_changed": 0.0,
+      "l2_diff": 0.0,
+      "rel_l2_diff": 0.0,
+      "max_abs_diff": 0.0
+    },
+    {
+      "name": "mlp_extractor.value_net.2.bias",
+      "role": "critic",
+      "shape": [
+        128
+      ],
+      "numel": 128,
+      "n_changed": 0,
+      "pct_changed": 0.0,
+      "l2_diff": 0.0,
+      "rel_l2_diff": 0.0,
+      "max_abs_diff": 0.0
+    },
+    {
+      "name": "action_net.weight",
+      "role": "actor",
+      "shape": [
+        2,
+        128
+      ],
+      "numel": 256,
+      "n_changed": 0,
+      "pct_changed": 0.0,
+      "l2_diff": 0.0,
+      "rel_l2_diff": 0.0,
+      "max_abs_diff": 0.0
+    },
+    {
+      "name": "action_net.bias",
+      "role": "actor",
+      "shape": [
+        2
+      ],
+      "numel": 2,
+      "n_changed": 0,
+      "pct_changed": 0.0,
+      "l2_diff": 0.0,
+      "rel_l2_diff": 0.0,
+      "max_abs_diff": 0.0
+    },
+    {
+      "name": "value_net.weight",
+      "role": "critic",
+      "shape": [
+        1,
+        128
+      ],
+      "numel": 128,
+      "n_changed": 0,
+      "pct_changed": 0.0,
+      "l2_diff": 0.0,
+      "rel_l2_diff": 0.0,
+      "max_abs_diff": 0.0
+    },
+    {
+      "name": "value_net.bias",
+      "role": "critic",
+      "shape": [
+        1
+      ],
+      "numel": 1,
+      "n_changed": 0,
+      "pct_changed": 0.0,
+      "l2_diff": 0.0,
+      "rel_l2_diff": 0.0,
+      "max_abs_diff": 0.0
+    }
+  ]
+}

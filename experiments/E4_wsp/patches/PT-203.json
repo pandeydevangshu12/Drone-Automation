@@ -1,0 +1,49 @@
+{
+  "kind": "patch",
+  "id": "PT-203",
+  "parent_checkpoint_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+  "diagnostic_id": "DX-001",
+  "hypothesis": "fwd x-0.5, 4 units: combined/graded reduction of units that raise forward speed near obstacles (DX-001)",
+  "rationale": "E3: forward-row edits clean but small; whole-column edits large but regress orbit/cluster",
+  "gradient_free": true,
+  "edits": [
+    {
+      "tensor": "action_net.weight",
+      "index": [
+        0,
+        59
+      ],
+      "old_value": -0.367905855178833,
+      "new_value": 0.1839529275894165
+    },
+    {
+      "tensor": "action_net.weight",
+      "index": [
+        0,
+        83
+      ],
+      "old_value": -0.31066617369651794,
+      "new_value": 0.15533308684825897
+    },
+    {
+      "tensor": "action_net.weight",
+      "index": [
+        0,
+        48
+      ],
+      "old_value": -0.3278374969959259,
+      "new_value": 0.16391874849796295
+    },
+    {
+      "tensor": "action_net.weight",
+      "index": [
+        0,
+        31
+      ],
+      "old_value": 0.28159859776496887,
+      "new_value": -0.14079929888248444
+    }
+  ],
+  "expected_effect": "",
+  "regression_risks": []
+}

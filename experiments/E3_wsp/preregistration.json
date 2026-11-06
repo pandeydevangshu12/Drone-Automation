@@ -1,0 +1,36 @@
+{
+  "experiment": "E3 - first gradient-free weight edits (sparse action_net column edits)",
+  "registered": "2026-11-04, before any candidate was generated or evaluated",
+  "parent": {"path": "runs/ppo_avoid_dr/final.zip",
+             "sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9"},
+  "diagnostic": "DX-001",
+  "unit_selection": "Units {59, 31, 83, 48} were selected in Phase 2 using DEV seeds (0-199). All gate decisions use HOLDOUT seeds only.",
+  "candidates": {
+    "PT-001..PT-012": "for u in [59, 31, 83, 48]: (a) zero action_net.weight[0,u] and [1,u]; (b) zero only [0,u] (forward row); (c) zero only [1,u] (yaw row). Ids in that order: u59 a/b/c = PT-001/002/003, u31 = PT-004..006, u83 = PT-007..009, u48 = PT-010..012."
+  },
+  "random_controls": {
+    "ids": "PT-101..PT-120",
+    "definition": "20 layer-2 units drawn without replacement from 0..127 excluding {59,31,83,48} with numpy default_rng(20261104); zero both action_net weights of that column (same edit type and size as variant (a)).",
+    "evaluated_on": "target cells only"
+  },
+  "evaluation": {
+    "split": "holdout", "seeds": "10000..10199", "episodes_per_cell": 200, "deterministic": true,
+    "target_cells_airsim_dyn": ["layouts:single", "layouts:slalom", "layouts:gap_narrow", "arena:level3", "arena:level4"],
+    "other_cells_airsim_dyn": ["layouts:offset1", "layouts:offset2", "layouts:gap_wide", "layouts:cluster", "layouts:cluster_rand", "arena:level0", "arena:level1", "arena:level2"],
+    "train_cells": ["arena:level0", "arena:level1", "arena:level2", "arena:level3", "arena:level4", "layouts:single", "layouts:offset1", "layouts:offset2", "layouts:gap_wide", "layouts:gap_narrow", "layouts:slalom", "layouts:cluster", "layouts:cluster_rand"]
+  },
+  "synthetic_gate": {
+    "G1_improves_target": "Pooled airsim_dyn target-cell success (1000 paired episodes) is higher than the parent, exact McNemar two-sided p < 0.01/12 (Bonferroni over the 12 candidates).",
+    "G2_beats_random_edits": "The candidate's pooled target improvement exceeds the improvement of ALL 20 random controls.",
+    "G3_no_regression_train": "No train-dynamics cell shows a decrease with exact McNemar p < 0.05, and pooled train-dynamics success drops by at most 1.0 percentage point.",
+    "G4_no_regression_other_dyn": "No other airsim_dyn cell shows a decrease with exact McNemar p < 0.05.",
+    "pass": "G1 and G2 and G3 and G4 -> registry status passed_synthetic_gate (NOT accepted)."
+  },
+  "airsim_confirmation_E3c": {
+    "who": "At most ONE candidate: the passing candidate with the largest pooled target improvement.",
+    "protocol": "20 episodes x 7 scenarios with the same airsim_eval wrapper as E0. Only one process drives the simulator.",
+    "accept_if": "Pooled success over single+gap_narrow+slalom (60 episodes) is higher than E0 (6/60) with one-sided Fisher exact p < 0.05, AND no scenario loses more than 3 successes relative to E0 (out of 20), AND sim-fault episodes are below 10%.",
+    "then": "registry status accepted; candidate copied to checkpoints/accepted/. Otherwise rejected, reported as a negative result."
+  },
+  "claims_scope": "Any improvement in AirSim is reported as compensating a vehicle-dynamics deployment gap, not as repairing a defect learned in the training environment."
+}

@@ -1,0 +1,27 @@
+{
+  "SettingsVersion": 1.2,
+  "SimMode": "Multirotor",
+  "ApiServerPort": 41451,
+  "ClockSpeed": 1.0,
+  "Vehicles": {
+    "Drone1": {
+      "VehicleType": "SimpleFlight",
+      "AutoCreate": true,
+      "Cameras": {
+        "front_center": {
+          "X": 0.25,
+          "Y": 0.0,
+          "Z": 0.0,
+          "Pitch": 0.0,
+          "Roll": 0.0,
+          "Yaw": 0.0,
+          "CaptureSettings": [
+            {"ImageType": 0, "Width": 256, "Height": 144, "FOV_Degrees": 66},
+            {"ImageType": 1, "Width": 256, "Height": 144, "FOV_Degrees": 66},
+            {"ImageType": 2, "Width": 256, "Height": 144, "FOV_Degrees": 66}
+          ]
+        }
+      }
+    }
+  }
+}

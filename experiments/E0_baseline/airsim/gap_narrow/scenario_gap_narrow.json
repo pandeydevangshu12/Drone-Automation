@@ -1,0 +1,31 @@
+{
+  "scenario": "gap_narrow",
+  "anchor": {
+    "north": 0.0,
+    "east": 0.0,
+    "down": 0.6814026236534119
+  },
+  "goal_rel": [
+    12.0,
+    0.0
+  ],
+  "goal_abs": [
+    12.0,
+    0.0
+  ],
+  "pillars": [
+    {
+      "id": 0,
+      "north": 6.0,
+      "east": -1.5,
+      "radius": 0.8
+    },
+    {
+      "id": 1,
+      "north": 6.0,
+      "east": 1.5,
+      "radius": 0.8
+    }
+  ],
+  "calibrated_radius_scale1": 0.4970312714576721
+}

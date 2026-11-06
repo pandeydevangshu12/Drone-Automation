@@ -1,0 +1,102 @@
+{
+  "seeds": "dev 0..59",
+  "format": "success/collision/timeout",
+  "cells": {
+    "airsim_dyn2:single": {
+      "PT-603": {
+        "success": 0.0,
+        "collision": 0.08333333333333333,
+        "timeout": 0.9166666666666666,
+        "mean_steps_success": null
+      }
+    },
+    "airsim_dyn2:offset1": {
+      "PT-603": {
+        "success": 0.0,
+        "collision": 0.0,
+        "timeout": 1.0,
+        "mean_steps_success": null
+      }
+    },
+    "airsim_dyn2:offset2": {
+      "PT-603": {
+        "success": 0.48333333333333334,
+        "collision": 0.0,
+        "timeout": 0.5166666666666667,
+        "mean_steps_success": 19.310344827586206
+      }
+    },
+    "airsim_dyn2:slalom": {
+      "PT-603": {
+        "success": 0.85,
+        "collision": 0.15,
+        "timeout": 0.0,
+        "mean_steps_success": 51.627450980392155
+      }
+    },
+    "airsim_dyn2:gap_wide": {
+      "PT-603": {
+        "success": 0.9166666666666666,
+        "collision": 0.05,
+        "timeout": 0.03333333333333333,
+        "mean_steps_success": 18.181818181818183
+      }
+    },
+    "airsim_dyn2:cluster": {
+      "PT-603": {
+        "success": 0.0,
+        "collision": 0.9833333333333333,
+        "timeout": 0.016666666666666666,
+        "mean_steps_success": null
+      }
+    },
+    "airsim_dyn2:level4": {
+      "PT-603": {
+        "success": 0.55,
+        "collision": 0.43333333333333335,
+        "timeout": 0.016666666666666666,
+        "mean_steps_success": 33.36363636363637
+      }
+    },
+    "train:single": {
+      "PT-603": {
+        "success": 1.0,
+        "collision": 0.0,
+        "timeout": 0.0,
+        "mean_steps_success": 50.56666666666667
+      }
+    },
+    "train:offset1": {
+      "PT-603": {
+        "success": 1.0,
+        "collision": 0.0,
+        "timeout": 0.0,
+        "mean_steps_success": 48.0
+      }
+    },
+    "train:cluster": {
+      "PT-603": {
+        "success": 0.6,
+        "collision": 0.23333333333333334,
+        "timeout": 0.16666666666666666,
+        "mean_steps_success": 257.0
+      }
+    },
+    "train:cluster_rand": {
+      "PT-603": {
+        "success": 0.8333333333333334,
+        "collision": 0.13333333333333333,
+        "timeout": 0.03333333333333333,
+        "mean_steps_success": 151.58
+      }
+    },
+    "train:level4": {
+      "PT-603": {
+        "success": 0.95,
+        "collision": 0.03333333333333333,
+        "timeout": 0.016666666666666666,
+        "mean_steps_success": 63.03508771929825
+      }
+    }
+  }
+}

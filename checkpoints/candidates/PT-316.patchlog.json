@@ -1,0 +1,52 @@
+{
+  "patch_id": "PT-316",
+  "parent": "C:\\drone_test\\runs\\ppo_avoid_dr\\final.zip",
+  "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+  "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-316.zip",
+  "candidate_sha256": "7007693cd755a26546023e869583f7e25b1acf455703c7de4c75dde0653ccca9",
+  "created": "2026-11-04 17:57:56",
+  "n_changed": 4,
+  "actor_params": 21892,
+  "pct_actor_changed": 0.01827151470856934,
+  "diagnostic_id": "DX-001",
+  "hypothesis": "RANDOM CONTROL family A: units [58, 113, 26, 5]",
+  "gradient_free": true,
+  "edits": [
+    {
+      "tensor": "action_net.weight",
+      "index": [
+        0,
+        58
+      ],
+      "old_value": -0.13521112501621246,
+      "new_value": -0.0
+    },
+    {
+      "tensor": "action_net.weight",
+      "index": [
+        0,
+        113
+      ],
+      "old_value": 0.11933333426713943,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "action_net.weight",
+      "index": [
+        0,
+        26
+      ],
+      "old_value": 0.17319120466709137,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "action_net.weight",
+      "index": [
+        0,
+        5
+      ],
+      "old_value": -0.0012073003454133868,
+      "new_value": -0.0
+    }
+  ]
+}

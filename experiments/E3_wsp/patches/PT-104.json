@@ -1,0 +1,31 @@
+{
+  "kind": "patch",
+  "id": "PT-104",
+  "parent_checkpoint_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+  "diagnostic_id": "DX-001",
+  "hypothesis": "RANDOM CONTROL: silence layer-2 unit 108",
+  "rationale": "random-edit control of identical type and size (preregistered)",
+  "gradient_free": true,
+  "edits": [
+    {
+      "tensor": "action_net.weight",
+      "index": [
+        0,
+        108
+      ],
+      "old_value": -0.2928839921951294,
+      "new_value": -0.0
+    },
+    {
+      "tensor": "action_net.weight",
+      "index": [
+        1,
+        108
+      ],
+      "old_value": -0.20030507445335388,
+      "new_value": -0.0
+    }
+  ],
+  "expected_effect": "",
+  "regression_risks": []
+}

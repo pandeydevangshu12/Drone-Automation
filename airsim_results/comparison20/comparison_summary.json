@@ -1,0 +1,28 @@
+{
+  "finetuned": {
+    "episodes": 20,
+    "successes": 20,
+    "success_rate": 1.0,
+    "wilson_95": [
+      0.8388748419471806,
+      1.0
+    ],
+    "collision_rate": 0,
+    "timeout_rate": 0,
+    "failsafe_rate": 0,
+    "mean_path_length": 9.586684263041514
+  },
+  "original": {
+    "episodes": 20,
+    "successes": 20,
+    "success_rate": 1.0,
+    "wilson_95": [
+      0.8388748419471806,
+      1.0
+    ],
+    "collision_rate": 0,
+    "timeout_rate": 0,
+    "failsafe_rate": 0,
+    "mean_path_length": 9.529812160764228
+  }
+}

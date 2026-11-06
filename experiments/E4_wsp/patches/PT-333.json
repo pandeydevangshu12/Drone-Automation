@@ -1,0 +1,85 @@
+{
+  "kind": "patch",
+  "id": "PT-333",
+  "parent_checkpoint_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+  "diagnostic_id": "DX-001",
+  "hypothesis": "RANDOM CONTROL family B: units [102, 119, 21, 92]",
+  "rationale": "preregistered random-edit control",
+  "gradient_free": true,
+  "edits": [
+    {
+      "tensor": "action_net.weight",
+      "index": [
+        0,
+        102
+      ],
+      "old_value": -0.07057154923677444,
+      "new_value": -0.03528577461838722
+    },
+    {
+      "tensor": "action_net.weight",
+      "index": [
+        1,
+        102
+      ],
+      "old_value": 0.08780024945735931,
+      "new_value": 0.04390012472867966
+    },
+    {
+      "tensor": "action_net.weight",
+      "index": [
+        0,
+        119
+      ],
+      "old_value": -0.02328573912382126,
+      "new_value": -0.01164286956191063
+    },
+    {
+      "tensor": "action_net.weight",
+      "index": [
+        1,
+        119
+      ],
+      "old_value": -0.2750522792339325,
+      "new_value": -0.13752613961696625
+    },
+    {
+      "tensor": "action_net.weight",
+      "index": [
+        0,
+        21
+      ],
+      "old_value": -0.1239091008901596,
+      "new_value": -0.0619545504450798
+    },
+    {
+      "tensor": "action_net.weight",
+      "index": [
+        1,
+        21
+      ],
+      "old_value": 0.045750610530376434,
+      "new_value": 0.022875305265188217
+    },
+    {
+      "tensor": "action_net.weight",
+      "index": [
+        0,
+        92
+      ],
+      "old_value": -0.08955838531255722,
+      "new_value": -0.04477919265627861
+    },
+    {
+      "tensor": "action_net.weight",
+      "index": [
+        1,
+        92
+      ],
+      "old_value": -0.1240963339805603,
+      "new_value": -0.06204816699028015
+    }
+  ],
+  "expected_effect": "",
+  "regression_risks": []
+}

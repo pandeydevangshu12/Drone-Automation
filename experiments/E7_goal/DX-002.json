@@ -1,0 +1,21 @@
+{
+  "kind": "diagnostic",
+  "id": "DX-002",
+  "parent_checkpoint_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+  "tier": "airsim",
+  "observed_failure": "Goal orbit: the drone reaches 1.5-4 m from the goal and circles at ~1.6-1.7 m/s until the 200-step limit, never entering the 0.8 m success radius. After PT-601 removed most single-pillar collisions, this became the failure on single as well (4/5 exploratory episodes).",
+  "evidence": [
+    {"type": "measured", "source": "experiments/E3_wsp/diagnostics/DX-002.json", "statement": "Superseded version: AirSim offset1 17/17 valid, offset2 19/20, gap_wide 2/20 are goal_orbit; a0 ~ +1.00 near the goal."},
+    {"type": "measured", "source": "experiments/E7_goal/dx002_quant.json (A: PT-601 AirSim flight logs with obs_00..38)", "statement": "On real AirSim states within 4 m of the goal the parent's raw pre-clip a0 is p10 2.5-2.6, median 2.9, p90 3.1-3.3 (single, offset1, offset2); PT-601's is ~1.9-2.3 (p90 ~3.0). The policy commands full speed near the goal with a large margin above the +1 clip."},
+    {"type": "measured", "source": "experiments/E7_goal/dx002_quant.json (A, B)", "statement": "Achieved yaw follows the previous command (coefficient 0.97-1.00, E0 and PT-601 logs independently). Near the goal AirSim achieves 1.01-1.09 rad/s against 1.41-1.50 commanded; orbit radius 1.5-1.7 m vs 0.8 m capture radius."},
+    {"type": "measured", "source": "docs/airsim_dyn_v2.md", "statement": "Adding a ~1 rad/s yaw ceiling to the synthetic tier reproduces orbiting (offset1 0/0/100 vs AirSim 0/0/100) and PT-601's AirSim single pattern (0/10/90 vs 0/20/80), which v1 missed (68% success)."}
+  ],
+  "hypotheses": [
+    {"type": "hypothesis", "statement": "The policy never learned to slow near the goal because training dynamics turn fast enough to capture at 3 m/s. Under AirSim's yaw ceiling and momentum, the full-speed turn radius exceeds the 0.8 m capture radius, so the drone orbits. Reducing commanded speed to < ~0.8 m/s within ~3 m of the goal should let it capture.", "confidence": "high", "locations": ["obs[34] goal distance -> forward action pathway", "action_net row 0 (raw a0 ~ 2.9 near goal)"], "would_falsify": "A goal-proximity brake that lowers commanded speed to < 0.8 m/s within 3 m of the goal does not reduce orbit timeouts in airsim_dyn2 or AirSim."}
+  ],
+  "proposed_experiments": [
+    {"description": "PT-602 = PT-601 + an LLM-constructed goal-proximity brake circuit (experiments/E7_goal/llm_proposal_PT-602.json): a0 -= 3.4*sigmoid(-3(d - 3.5 m)). Validate offline, dev-check under airsim_dyn2 and train, then preregister with PT-601 on test3.", "expected_outcome": "Orbit timeouts on single/offset1/offset2 under airsim_dyn2 fall substantially; train-dynamics success unchanged; episodes slightly longer.", "regression_risks": ["stalling short of the goal if raw a0 is unusually low", "slower arrival -> timeouts on long routes", "obstacles inside the last 3.5 m approached more slowly (expected to help)"]}
+  ],
+  "insufficient_evidence": false,
+  "notes": "Updated copy for E7; the E3 version is left unchanged."
+}

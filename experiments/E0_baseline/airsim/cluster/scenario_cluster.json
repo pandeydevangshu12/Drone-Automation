@@ -1,0 +1,73 @@
+{
+  "scenario": "cluster",
+  "anchor": {
+    "north": 0.0,
+    "east": 0.0,
+    "down": 0.6730409264564514
+  },
+  "goal_rel": [
+    15.0,
+    0.0
+  ],
+  "goal_abs": [
+    15.0,
+    0.0
+  ],
+  "pillars": [
+    {
+      "id": 0,
+      "north": 8.21,
+      "east": 1.72,
+      "radius": 0.86
+    },
+    {
+      "id": 1,
+      "north": 3.83,
+      "east": -3.84,
+      "radius": 1.0
+    },
+    {
+      "id": 2,
+      "north": 10.59,
+      "east": -0.31,
+      "radius": 0.97
+    },
+    {
+      "id": 3,
+      "north": 4.12,
+      "east": 1.12,
+      "radius": 0.59
+    },
+    {
+      "id": 4,
+      "north": 8.4,
+      "east": -3.85,
+      "radius": 0.87
+    },
+    {
+      "id": 5,
+      "north": 6.0,
+      "east": -1.09,
+      "radius": 0.84
+    },
+    {
+      "id": 6,
+      "north": 3.91,
+      "east": 3.81,
+      "radius": 0.78
+    },
+    {
+      "id": 7,
+      "north": 12.29,
+      "east": 3.01,
+      "radius": 0.7
+    },
+    {
+      "id": 8,
+      "north": 12.4,
+      "east": -3.48,
+      "radius": 0.97
+    }
+  ],
+  "calibrated_radius_scale1": 0.4970312714576721
+}

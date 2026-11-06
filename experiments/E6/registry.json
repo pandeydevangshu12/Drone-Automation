@@ -1,0 +1,18 @@
+{
+  "candidates": {
+    "PT-601": {
+      "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-601.zip",
+      "candidate_sha256": "e57bd9279ef7b5a30485e3fd349b79cdf51a6e84553b06cba241d553a2e73047",
+      "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+      "n_changed": 427,
+      "diagnostic_id": "DX-001",
+      "status": "candidate",
+      "history": [
+        {
+          "t": "2026-11-04 22:27:32",
+          "status": "candidate"
+        }
+      ]
+    }
+  }
+}

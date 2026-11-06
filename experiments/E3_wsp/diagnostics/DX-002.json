@@ -1,0 +1,20 @@
+{
+  "kind": "diagnostic",
+  "id": "DX-002",
+  "parent_checkpoint_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+  "tier": "airsim",
+  "observed_failure": "Goal orbit: the drone reaches 1-3 m from the goal and circles at ~2.4 m/s until the 200-step limit, never entering the 0.8 m success radius.",
+  "evidence": [
+    {"type": "measured", "source": "experiments/E2_diagnostics/failure_classes.csv", "statement": "AirSim: offset1 17/17 valid episodes, offset2 19/20, gap_wide 2/20 are goal_orbit."},
+    {"type": "measured", "source": "phase-2 orbit comparison (docs/phase2_report.md#3)", "statement": "Within 3 m of the goal, AirSim and airsim_dyn both show a0 ~ +1.00 and a1 ~ -0.7 (sustained right turn), |heading error| ~ 47-55 deg."},
+    {"type": "measured", "source": "experiments/E2_diagnostics/synthetic_airsim_dyn/synthetic_metrics_dev.csv", "statement": "airsim_dyn under-reproduces the rate: offset1 17.5% / offset2 12% timeouts vs 100% / 95% in AirSim; circling speed 2.1 vs 2.4 m/s."}
+  ],
+  "hypotheses": [
+    {"type": "hypothesis", "statement": "The policy has no learned 'slow down near the goal' behaviour because, with 0.3 s dynamics and a 3 m/s cap, a turn radius v/w = 2 m was never a problem in training; with momentum the effective radius exceeds the 0.8 m capture radius.", "confidence": "medium", "locations": ["goal-distance input obs[34] -> forward action pathway", "action_net row 0"], "would_falsify": "An edit that lowers a0 when obs[34] is small does not reduce orbiting in AirSim."}
+  ],
+  "proposed_experiments": [
+    {"description": "Deferred until AirSim observation logging (obs_00..38) is exercised: record orbit-phase observations in AirSim, then locate units whose activation tracks obs[34] (goal distance) and contributes to a0.", "expected_outcome": "A small set of units encodes 'near goal'; scaling their forward contribution reduces orbiting.", "regression_risks": ["slower arrival everywhere", "stalling short of the goal"]}
+  ],
+  "insufficient_evidence": true,
+  "notes": "The fast synthetic tier under-reproduces orbiting, so it is not a reliable screen for this failure. No edit is proposed until AirSim observation traces exist."
+}

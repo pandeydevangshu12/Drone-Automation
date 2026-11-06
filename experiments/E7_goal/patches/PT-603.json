@@ -1,0 +1,33 @@
+{
+  "kind": "patch",
+  "id": "PT-603",
+  "parent_checkpoint_sha256": "bff4399f63eeccf9209848ff45f37293f12f55a0b10d31b38c5c4ae967ba703e",
+  "diagnostic_id": "DX-002",
+  "hypothesis": "Goal brake gated by AND(goal distance < 3.5 m, speed > 1 m/s): the goal gate unit J=97 also reads PT-601's speed detector K=94, so a stopped drone near the goal keeps its normal forward drive.",
+  "rationale": "LLM-constructed (experiments/E7_goal/llm_proposal_PT-603.json); see reasoning there",
+  "gradient_free": true,
+  "edits": [
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        97,
+        94
+      ],
+      "old_value": 0.0,
+      "new_value": 5.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        97
+      ],
+      "old_value": 0.0,
+      "new_value": -5.0
+    }
+  ],
+  "expected_effect": "Orbit fix of PT-602 largely kept under airsim_dyn2 (near-goal speed held at or below ~1 m/s by brake pulses); training-dynamics stalls removed.",
+  "regression_risks": [
+    "equilibrium near-goal speed ~1 m/s gives a turn radius of ~1.1 m at a 0.9 rad/s yaw ceiling, close to the 0.8 m capture radius, so some orbits may return",
+    "brake pulses may make the approach jerky"
+  ]
+}

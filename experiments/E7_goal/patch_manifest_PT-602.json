@@ -1,0 +1,31 @@
+{
+  "id": "PT-602",
+  "proposal": "experiments/E7_goal/llm_proposal_PT-602.json",
+  "authored_by": {
+    "model": "Claude Opus 5.5",
+    "model_id": "claude-opus-5-5",
+    "interface": "Claude Code (file-based, no API loop)",
+    "date": "2026-11-04"
+  },
+  "parent": "checkpoints/candidates/PT-601.zip",
+  "parent_sha256": "e57bd9279ef7b5a30485e3fd349b79cdf51a6e84553b06cba241d553a2e73047",
+  "candidate": "checkpoints/candidates/PT-602.zip",
+  "candidate_sha256": "bff4399f63eeccf9209848ff45f37293f12f55a0b10d31b38c5c4ae967ba703e",
+  "n_edits": 424,
+  "edits_by_tensor": {
+    "mlp_extractor.policy_net.0.weight": 39,
+    "mlp_extractor.policy_net.0.bias": 1,
+    "mlp_extractor.policy_net.2.weight": 253,
+    "mlp_extractor.policy_net.2.bias": 127,
+    "action_net.weight": 2,
+    "action_net.bias": 2
+  },
+  "actor_fraction": 0.0193678055910835,
+  "root_checkpoint_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+  "patch_file": "experiments/E7_goal/patches/PT-602.json",
+  "roles": {
+    "numerical_choices": "LLM (llm_proposal.json)",
+    "application": "wsp/e6/build_circuit.py (rule arithmetic only)",
+    "verification": "wsp/e6/validate_circuit.py (independent)"
+  }
+}

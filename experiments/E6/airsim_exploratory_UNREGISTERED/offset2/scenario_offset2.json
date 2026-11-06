@@ -1,0 +1,25 @@
+{
+  "scenario": "offset2",
+  "anchor": {
+    "north": 0.0,
+    "east": 0.0,
+    "down": 0.6761744618415833
+  },
+  "goal_rel": [
+    12.0,
+    0.0
+  ],
+  "goal_abs": [
+    12.0,
+    0.0
+  ],
+  "pillars": [
+    {
+      "id": 0,
+      "north": 6.0,
+      "east": 2.0,
+      "radius": 0.8
+    }
+  ],
+  "calibrated_radius_scale1": 0.4970312714576721
+}

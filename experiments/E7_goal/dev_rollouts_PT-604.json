@@ -1,0 +1,102 @@
+{
+  "seeds": "dev 0..59",
+  "format": "success/collision/timeout",
+  "cells": {
+    "airsim_dyn2:single": {
+      "PT-604": {
+        "success": 0.9166666666666666,
+        "collision": 0.08333333333333333,
+        "timeout": 0.0,
+        "mean_steps_success": 36.6
+      }
+    },
+    "airsim_dyn2:offset1": {
+      "PT-604": {
+        "success": 1.0,
+        "collision": 0.0,
+        "timeout": 0.0,
+        "mean_steps_success": 30.45
+      }
+    },
+    "airsim_dyn2:offset2": {
+      "PT-604": {
+        "success": 1.0,
+        "collision": 0.0,
+        "timeout": 0.0,
+        "mean_steps_success": 22.483333333333334
+      }
+    },
+    "airsim_dyn2:slalom": {
+      "PT-604": {
+        "success": 0.9333333333333333,
+        "collision": 0.06666666666666667,
+        "timeout": 0.0,
+        "mean_steps_success": 37.42857142857143
+      }
+    },
+    "airsim_dyn2:gap_wide": {
+      "PT-604": {
+        "success": 0.95,
+        "collision": 0.05,
+        "timeout": 0.0,
+        "mean_steps_success": 19.70175438596491
+      }
+    },
+    "airsim_dyn2:cluster": {
+      "PT-604": {
+        "success": 0.0,
+        "collision": 1.0,
+        "timeout": 0.0,
+        "mean_steps_success": null
+      }
+    },
+    "airsim_dyn2:level4": {
+      "PT-604": {
+        "success": 0.6333333333333333,
+        "collision": 0.36666666666666664,
+        "timeout": 0.0,
+        "mean_steps_success": 26.394736842105264
+      }
+    },
+    "train:single": {
+      "PT-604": {
+        "success": 1.0,
+        "collision": 0.0,
+        "timeout": 0.0,
+        "mean_steps_success": 67.75
+      }
+    },
+    "train:offset1": {
+      "PT-604": {
+        "success": 1.0,
+        "collision": 0.0,
+        "timeout": 0.0,
+        "mean_steps_success": 66.58333333333333
+      }
+    },
+    "train:cluster": {
+      "PT-604": {
+        "success": 0.38333333333333336,
+        "collision": 0.35,
+        "timeout": 0.26666666666666666,
+        "mean_steps_success": 259.2608695652174
+      }
+    },
+    "train:cluster_rand": {
+      "PT-604": {
+        "success": 0.8333333333333334,
+        "collision": 0.08333333333333333,
+        "timeout": 0.08333333333333333,
+        "mean_steps_success": 204.7
+      }
+    },
+    "train:level4": {
+      "PT-604": {
+        "success": 0.95,
+        "collision": 0.016666666666666666,
+        "timeout": 0.03333333333333333,
+        "mean_steps_success": 93.19298245614036
+      }
+    }
+  }
+}
