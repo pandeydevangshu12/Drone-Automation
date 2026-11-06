@@ -1,0 +1,13 @@
+{
+  "episodes": 1,
+  "success_rate": 0.0,
+  "collision_rate": 0.0,
+  "timeout_rate": 1.0,
+  "failsafe_rate": 0.0,
+  "mean_inference_ms": 1.727139171756183,
+  "mean_perception_ms": 264.06916832978214,
+  "control_hz": 3.758174734689158,
+  "model": "runs\\ppo_avoid_dr\\final.zip",
+  "depth_type": "planar",
+  "vehicle": "Drone1"
+}

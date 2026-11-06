@@ -1,0 +1,49 @@
+{
+  "kind": "patch",
+  "id": "PT-318",
+  "parent_checkpoint_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+  "diagnostic_id": "DX-001",
+  "hypothesis": "RANDOM CONTROL family A: units [25, 58, 40, 37]",
+  "rationale": "preregistered random-edit control",
+  "gradient_free": true,
+  "edits": [
+    {
+      "tensor": "action_net.weight",
+      "index": [
+        0,
+        25
+      ],
+      "old_value": -0.1271877884864807,
+      "new_value": -0.0
+    },
+    {
+      "tensor": "action_net.weight",
+      "index": [
+        0,
+        58
+      ],
+      "old_value": -0.13521112501621246,
+      "new_value": -0.0
+    },
+    {
+      "tensor": "action_net.weight",
+      "index": [
+        0,
+        40
+      ],
+      "old_value": 0.02239752747118473,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "action_net.weight",
+      "index": [
+        0,
+        37
+      ],
+      "old_value": 0.04797358438372612,
+      "new_value": 0.0
+    }
+  ],
+  "expected_effect": "",
+  "regression_risks": []
+}

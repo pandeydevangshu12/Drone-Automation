@@ -1,0 +1,25 @@
+{
+  "patch_id": "PT-005",
+  "parent": "C:\\drone_test\\runs\\ppo_avoid_dr\\final.zip",
+  "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+  "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-005.zip",
+  "candidate_sha256": "15926233045a3997ba03a22841b1c48d5b89010b6d8310096e35629c64c88dba",
+  "created": "2026-11-04 17:02:40",
+  "n_changed": 1,
+  "actor_params": 21892,
+  "pct_actor_changed": 0.004567878677142335,
+  "diagnostic_id": "DX-001",
+  "hypothesis": "Layer-2 unit 31 raises forward speed near obstacles (DX-001 H1/H2); silence its forward row only.",
+  "gradient_free": true,
+  "edits": [
+    {
+      "tensor": "action_net.weight",
+      "index": [
+        0,
+        31
+      ],
+      "old_value": 0.28159859776496887,
+      "new_value": 0.0
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "patch_id": "PT-117",
+  "parent": "C:\\drone_test\\runs\\ppo_avoid_dr\\final.zip",
+  "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+  "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-117.zip",
+  "candidate_sha256": "5efd9692bd4fb908714770c7092aaa057e71d88e11ffd96784009cfe28528a7d",
+  "created": "2026-11-04 17:02:44",
+  "n_changed": 2,
+  "actor_params": 21892,
+  "pct_actor_changed": 0.00913575735428467,
+  "diagnostic_id": "DX-001",
+  "hypothesis": "RANDOM CONTROL: silence layer-2 unit 110",
+  "gradient_free": true,
+  "edits": [
+    {
+      "tensor": "action_net.weight",
+      "index": [
+        0,
+        110
+      ],
+      "old_value": -0.039905618876218796,
+      "new_value": -0.0
+    },
+    {
+      "tensor": "action_net.weight",
+      "index": [
+        1,
+        110
+      ],
+      "old_value": -0.1954619288444519,
+      "new_value": -0.0
+    }
+  ]
+}

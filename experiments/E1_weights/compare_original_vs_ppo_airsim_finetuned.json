@@ -1,0 +1,205 @@
+{
+  "a": {
+    "path": "runs/ppo_avoid_dr/final.zip",
+    "sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9"
+  },
+  "b": {
+    "path": "runs/ppo_airsim_finetuned/final.zip",
+    "sha256": "72e128e60c5c031a8288f029b09d0258656630dbb502f333766695e7c5da9261"
+  },
+  "atol": 0.0,
+  "summary": {
+    "actor": {
+      "changed": 21891,
+      "total": 21892,
+      "pct": 99.99543212132286
+    },
+    "critic": {
+      "changed": 21660,
+      "total": 21761,
+      "pct": 99.53586691788061
+    },
+    "shared": {
+      "changed": 0,
+      "total": 0,
+      "pct": 0.0
+    }
+  },
+  "tensors": [
+    {
+      "name": "log_std",
+      "role": "actor",
+      "shape": [
+        2
+      ],
+      "numel": 2,
+      "n_changed": 2,
+      "pct_changed": 100.0,
+      "l2_diff": 0.003275213101060685,
+      "rel_l2_diff": 0.0029153675115958988,
+      "max_abs_diff": 0.0031700730323791504
+    },
+    {
+      "name": "mlp_extractor.policy_net.0.weight",
+      "role": "actor",
+      "shape": [
+        128,
+        39
+      ],
+      "numel": 4992,
+      "n_changed": 4992,
+      "pct_changed": 100.0,
+      "l2_diff": 0.03082830337917057,
+      "rel_l2_diff": 0.002474268000264004,
+      "max_abs_diff": 0.0020810235291719437
+    },
+    {
+      "name": "mlp_extractor.policy_net.0.bias",
+      "role": "actor",
+      "shape": [
+        128
+      ],
+      "numel": 128,
+      "n_changed": 128,
+      "pct_changed": 100.0,
+      "l2_diff": 0.0038873748476273493,
+      "rel_l2_diff": 0.0025136871519357683,
+      "max_abs_diff": 0.0010958760976791382
+    },
+    {
+      "name": "mlp_extractor.policy_net.2.weight",
+      "role": "actor",
+      "shape": [
+        128,
+        128
+      ],
+      "numel": 16384,
+      "n_changed": 16383,
+      "pct_changed": 99.993896484375,
+      "l2_diff": 0.0762989283528479,
+      "rel_l2_diff": 0.003232315986431779,
+      "max_abs_diff": 0.0033088783675339073
+    },
+    {
+      "name": "mlp_extractor.policy_net.2.bias",
+      "role": "actor",
+      "shape": [
+        128
+      ],
+      "numel": 128,
+      "n_changed": 128,
+      "pct_changed": 100.0,
+      "l2_diff": 0.005328521615546077,
+      "rel_l2_diff": 0.004660811524186438,
+      "max_abs_diff": 0.00163307785987854
+    },
+    {
+      "name": "mlp_extractor.value_net.0.weight",
+      "role": "critic",
+      "shape": [
+        128,
+        39
+      ],
+      "numel": 4992,
+      "n_changed": 4992,
+      "pct_changed": 100.0,
+      "l2_diff": 0.10911830314236269,
+      "rel_l2_diff": 0.00452802492266647,
+      "max_abs_diff": 0.006752759218215942
+    },
+    {
+      "name": "mlp_extractor.value_net.0.bias",
+      "role": "critic",
+      "shape": [
+        128
+      ],
+      "numel": 128,
+      "n_changed": 128,
+      "pct_changed": 100.0,
+      "l2_diff": 0.014650481741194153,
+      "rel_l2_diff": 0.00470243920829577,
+      "max_abs_diff": 0.004559695720672607
+    },
+    {
+      "name": "mlp_extractor.value_net.2.weight",
+      "role": "critic",
+      "shape": [
+        128,
+        128
+      ],
+      "numel": 16384,
+      "n_changed": 16284,
+      "pct_changed": 99.3896484375,
+      "l2_diff": 0.34839604932233603,
+      "rel_l2_diff": 0.009408940689690837,
+      "max_abs_diff": 0.01623585820198059
+    },
+    {
+      "name": "mlp_extractor.value_net.2.bias",
+      "role": "critic",
+      "shape": [
+        128
+      ],
+      "numel": 128,
+      "n_changed": 127,
+      "pct_changed": 99.21875,
+      "l2_diff": 0.029565588207917815,
+      "rel_l2_diff": 0.01595898271693312,
+      "max_abs_diff": 0.010896407067775726
+    },
+    {
+      "name": "action_net.weight",
+      "role": "actor",
+      "shape": [
+        2,
+        128
+      ],
+      "numel": 256,
+      "n_changed": 256,
+      "pct_changed": 100.0,
+      "l2_diff": 0.006764069212035679,
+      "rel_l2_diff": 0.0029667876488625043,
+      "max_abs_diff": 0.001434817910194397
+    },
+    {
+      "name": "action_net.bias",
+      "role": "actor",
+      "shape": [
+        2
+      ],
+      "numel": 2,
+      "n_changed": 2,
+      "pct_changed": 100.0,
+      "l2_diff": 9.873669177046041e-05,
+      "rel_l2_diff": 0.000761241423803304,
+      "max_abs_diff": 8.595164399594069e-05
+    },
+    {
+      "name": "value_net.weight",
+      "role": "critic",
+      "shape": [
+        1,
+        128
+      ],
+      "numel": 128,
+      "n_changed": 128,
+      "pct_changed": 100.0,
+      "l2_diff": 0.06244305212282026,
+      "rel_l2_diff": 0.009916558035637475,
+      "max_abs_diff": 0.007413893938064575
+    },
+    {
+      "name": "value_net.bias",
+      "role": "critic",
+      "shape": [
+        1
+      ],
+      "numel": 1,
+      "n_changed": 1,
+      "pct_changed": 100.0,
+      "l2_diff": 0.005577385425567627,
+      "rel_l2_diff": 0.012429548887061702,
+      "max_abs_diff": 0.005577385425567627
+    }
+  ]
+}

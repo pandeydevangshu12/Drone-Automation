@@ -1,0 +1,33 @@
+{
+  "patch_id": "PT-603",
+  "parent": "C:\\drone_test\\checkpoints\\candidates\\PT-602.zip",
+  "parent_sha256": "bff4399f63eeccf9209848ff45f37293f12f55a0b10d31b38c5c4ae967ba703e",
+  "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-603.zip",
+  "candidate_sha256": "e5f6bd1ce72c183481cd5bd6a9f84e1489c00ee2458ca61cf8545edb06b3ee10",
+  "created": "2026-11-04 23:50:14",
+  "n_changed": 2,
+  "actor_params": 21892,
+  "pct_actor_changed": 0.00913575735428467,
+  "diagnostic_id": "DX-002",
+  "hypothesis": "Goal brake gated by AND(goal distance < 3.5 m, speed > 1 m/s): the goal gate unit J=97 also reads PT-601's speed detector K=94, so a stopped drone near the goal keeps its normal forward drive.",
+  "gradient_free": true,
+  "edits": [
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        97,
+        94
+      ],
+      "old_value": 0.0,
+      "new_value": 5.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        97
+      ],
+      "old_value": 0.0,
+      "new_value": -5.0
+    }
+  ]
+}

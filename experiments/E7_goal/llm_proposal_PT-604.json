@@ -1,0 +1,46 @@
+{
+  "kind": "llm_circuit_proposal",
+  "id": "PT-604",
+  "authored_by": {"model": "Claude Opus 5.5", "model_id": "claude-opus-5-5", "interface": "Claude Code (file-based, no API loop)",
+                  "date": "2026-11-04"},
+  "prompt": {
+    "summary": "Second dev-seed revision of the goal brake (approved plan, Step 3). PT-602 fixed orbiting under airsim_dyn2 but stalled under training dynamics; PT-603 (AND with PT-601's soft speed unit) removed the stall but lost the orbit fix.",
+    "evidence_given_to_llm": ["experiments/E7_goal/dev_rollouts_PT-603.log", "experiments/E7_goal/validate_PT-602_rollouts.log",
+                              "diagnosis of PT-603: h1_42 = tanh(-6(d/20 - 0.175)) is only ~0.3 at 2.5 m and h1_94 = tanh(v - 1) only ~0.5 at 1.6 m/s, so the AND gate gave ~0.15 during orbits; the truth table in llm_proposal_PT-603.json wrongly assumed saturated (+/-1) inputs",
+                              "gate grid over d in [0.5, 10] m x v in [0, 3] m/s for the design below (computed before building)"]
+  },
+  "parent_checkpoint": "checkpoints/candidates/PT-602.zip",
+  "parent_sha256": "bff4399f63eeccf9209848ff45f37293f12f55a0b10d31b38c5c4ae967ba703e",
+  "root_checkpoint_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+  "diagnostic_id": "DX-002",
+  "hypothesis": "Goal brake gated by a sharp AND(goal distance < ~3.3 m, speed > 0.5 m/s): brake orbiting/fast approaches near the goal, never brake a slow or stopped drone.",
+  "expected_effect": "Keep PT-602's orbit fix under airsim_dyn2 (near-goal speed held at ~0.5 m/s, turn radius ~0.55 m < 0.8 m capture radius) and remove its training-dynamics stall.",
+  "regression_risks": ["approach to the goal oscillates around 0.5 m/s (brake pulses): slower, jerkier final approach",
+                       "a sharp distance gate is a discontinuity in behaviour at ~3.3 m"],
+
+  "circuit": {
+    "intended": "a0' = a0_PT601 - 3.4 * [d < 3.3 m] * [v > 0.5 m/s]   (smooth AND)",
+    "implemented": "h1_42 = tanh(-40(obs34 - 0.175)); h1_73 = tanh(15(obs35 - 0.5/3)); h2_97 = tanh(4(h1_42 + h1_73 - 1)); a0' = a0_PT601 - 1.7(1 + h2_97)",
+    "gate_grid_checked": {"on (>=0.97)": "d <= 2.5 m and v >= 0.6 m/s; d = 3.0 m and v >= 0.75 m/s",
+                          "off (<=0.001)": "v <= 0.25 m/s at any distance; d >= 4.0 m at any speed",
+                          "half": "v = 0.5 m/s (near); d = 3.5 m (fast)"}
+  },
+
+  "reasoning": [
+    "An AND in one tanh layer needs inputs that saturate at +/-1 over the regions that matter. So both detectors are made sharp: proximity alpha -6 -> -40 (h1_42 = 0.96 at 2.5 m, -0.96 at 4.5 m) and a new speed detector with tanh(5(v - 0.5)) (h1_73 = -0.99 at rest, +0.85 at 0.75 m/s). PT-601's u94 stays untouched, because its soft shape is PT-601's speed brake.",
+    "Speed threshold 0.5 m/s: at the AirSim-like 0.9 rad/s yaw ceiling the turn radius at 0.5 m/s is ~0.55 m, inside the 0.8 m capture radius. The 1 m/s threshold of PT-603 gives ~1.1 m, outside it.",
+    "Distance threshold: d0 kept at 3.5 m in the detector; with the sharp AND the effective edge is ~3.3 m. The orbit band in AirSim is 1.5-4 m, and the gate is on below 3 m.",
+    "K = layer-1 u73: saturated at -0.99942 (std 0.0086), mean replacement changes clipped actions by at most 0.018 (a0) / 0.022 (a1); the last of the three dead units.",
+    "J stays u97 with c = 3.4 (action_net weights unchanged). Its row becomes beta = 4 on u42 and u73, bias -4; the PT-603 connection from u94 is NOT included (this patch is applied to PT-602, not PT-603).",
+    "Budget: about 300 edits in this patch; unique entries changed vs the original stay below 5% of the actor (checked by the validator)."
+  ],
+
+  "ops": [
+    {"op": "repurpose_l1", "K": 73, "feature": 35, "alpha": 15.0, "s0": 0.16666667, "m_K": -0.99942, "keep_to": 97},
+    {"op": "set", "tensor": "mlp_extractor.policy_net.2.weight", "index": [97, 73], "new_value": 4.0},
+    {"op": "set", "tensor": "mlp_extractor.policy_net.2.weight", "index": [97, 42], "new_value": 4.0},
+    {"op": "set", "tensor": "mlp_extractor.policy_net.2.bias", "index": [97], "new_value": -4.0},
+    {"op": "set", "tensor": "mlp_extractor.policy_net.0.weight", "index": [42, 34], "new_value": -40.0},
+    {"op": "set", "tensor": "mlp_extractor.policy_net.0.bias", "index": [42], "new_value": 7.0}
+  ]
+}

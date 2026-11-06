@@ -1,0 +1,30 @@
+{
+  "id": "PT-601",
+  "proposal": "experiments/E6/llm_proposal.json",
+  "authored_by": {
+    "model": "Claude Opus 5.5",
+    "model_id": "claude-opus-5-5",
+    "interface": "Claude Code (file-based, no API loop)",
+    "date": "2026-11-04"
+  },
+  "parent": "runs/ppo_avoid_dr/final.zip",
+  "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+  "candidate": "checkpoints/candidates/PT-601.zip",
+  "candidate_sha256": "e57bd9279ef7b5a30485e3fd349b79cdf51a6e84553b06cba241d553a2e73047",
+  "n_edits": 427,
+  "edits_by_tensor": {
+    "mlp_extractor.policy_net.0.weight": 39,
+    "mlp_extractor.policy_net.0.bias": 1,
+    "mlp_extractor.policy_net.2.weight": 255,
+    "mlp_extractor.policy_net.2.bias": 128,
+    "action_net.weight": 2,
+    "action_net.bias": 2
+  },
+  "actor_fraction": 0.01950484195139777,
+  "patch_file": "experiments/E6/patches/PT-601.json",
+  "roles": {
+    "numerical_choices": "LLM (llm_proposal.json)",
+    "application": "wsp/e6/build_circuit.py (rule arithmetic only)",
+    "verification": "wsp/e6/validate_circuit.py (independent)"
+  }
+}

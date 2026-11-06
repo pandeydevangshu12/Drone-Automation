@@ -1,0 +1,23 @@
+{
+  "tier": "airsim",
+  "model": "checkpoints/candidates/PT-603.zip",
+  "rows": [
+    {
+      "tier": "airsim",
+      "scenario": "single",
+      "episodes_run": 20,
+      "episodes_valid": 20,
+      "sim_fault_episodes": "",
+      "success_rate": 0.4,
+      "success_ci_low": 0.21880396741419272,
+      "success_ci_high": 0.613422057684794,
+      "collision_rate": 0.6,
+      "timeout_rate": 0.0,
+      "failsafe_rate": 0.0,
+      "mean_steps": 42.6,
+      "mean_path_length_m": 18.647876355102323,
+      "control_hz": 3.3986226102159356,
+      "model": "checkpoints/candidates/PT-603.zip"
+    }
+  ]
+}

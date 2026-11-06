@@ -1,0 +1,134 @@
+{
+  "scenarios": [
+    "open_space",
+    "single_pillar",
+    "multiple_pillars",
+    "narrow_corridor",
+    "wall_obstacle"
+  ],
+  "rows": 10,
+  "simulation_only": true,
+  "ppo_weights_modified": false,
+  "metrics": [
+    {
+      "scenario": "open_space",
+      "controller": "Original PPO",
+      "success": 1,
+      "collision": 0,
+      "outcome": "success",
+      "completion_time_s": 4.0,
+      "path_length_m": 12.000000000000007,
+      "minimum_obstacle_clearance_m": 8.0,
+      "safety_interventions": 0,
+      "steps": 40
+    },
+    {
+      "scenario": "open_space",
+      "controller": "Hybrid PPO",
+      "success": 1,
+      "collision": 0,
+      "outcome": "success",
+      "completion_time_s": 4.0,
+      "path_length_m": 12.000000000000007,
+      "minimum_obstacle_clearance_m": 8.0,
+      "safety_interventions": 0,
+      "steps": 40
+    },
+    {
+      "scenario": "single_pillar",
+      "controller": "Original PPO",
+      "success": 0,
+      "collision": 1,
+      "outcome": "collision",
+      "completion_time_s": 1.5,
+      "path_length_m": 4.499999999999999,
+      "minimum_obstacle_clearance_m": 0.25000000000000067,
+      "safety_interventions": 0,
+      "steps": 15
+    },
+    {
+      "scenario": "single_pillar",
+      "controller": "Hybrid PPO",
+      "success": 0,
+      "collision": 0,
+      "outcome": "timeout",
+      "completion_time_s": 50.0,
+      "path_length_m": 3.6499999634921583,
+      "minimum_obstacle_clearance_m": 0.8000000365078417,
+      "safety_interventions": 491,
+      "steps": 500
+    },
+    {
+      "scenario": "multiple_pillars",
+      "controller": "Original PPO",
+      "success": 0,
+      "collision": 1,
+      "outcome": "collision",
+      "completion_time_s": 1.2000000000000002,
+      "path_length_m": 3.5999999999999996,
+      "minimum_obstacle_clearance_m": 0.15000000000000013,
+      "safety_interventions": 0,
+      "steps": 12
+    },
+    {
+      "scenario": "multiple_pillars",
+      "controller": "Hybrid PPO",
+      "success": 0,
+      "collision": 0,
+      "outcome": "timeout",
+      "completion_time_s": 50.0,
+      "path_length_m": 2.6499999649822708,
+      "minimum_obstacle_clearance_m": 0.8000000350177292,
+      "safety_interventions": 495,
+      "steps": 500
+    },
+    {
+      "scenario": "narrow_corridor",
+      "controller": "Original PPO",
+      "success": 1,
+      "collision": 0,
+      "outcome": "success",
+      "completion_time_s": 4.0,
+      "path_length_m": 12.000000000000007,
+      "minimum_obstacle_clearance_m": 0.7500000000000001,
+      "safety_interventions": 0,
+      "steps": 40
+    },
+    {
+      "scenario": "narrow_corridor",
+      "controller": "Hybrid PPO",
+      "success": 0,
+      "collision": 0,
+      "outcome": "timeout",
+      "completion_time_s": 50.0,
+      "path_length_m": 5.629189923405651,
+      "minimum_obstacle_clearance_m": 0.8000000403228235,
+      "safety_interventions": 487,
+      "steps": 500
+    },
+    {
+      "scenario": "wall_obstacle",
+      "controller": "Original PPO",
+      "success": 0,
+      "collision": 1,
+      "outcome": "collision",
+      "completion_time_s": 1.9000000000000001,
+      "path_length_m": 5.699999999999998,
+      "minimum_obstacle_clearance_m": 0.10000000000000142,
+      "safety_interventions": 0,
+      "steps": 19
+    },
+    {
+      "scenario": "wall_obstacle",
+      "controller": "Hybrid PPO",
+      "success": 0,
+      "collision": 0,
+      "outcome": "timeout",
+      "completion_time_s": 50.0,
+      "path_length_m": 4.6999999646097415,
+      "minimum_obstacle_clearance_m": 0.8000000353902585,
+      "safety_interventions": 488,
+      "steps": 500
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "episodes": 1,
+  "success_rate": 1.0,
+  "collision_rate": 0.0,
+  "timeout_rate": 0.0,
+  "failsafe_rate": 0.0,
+  "mean_inference_ms": 1.2830524439258235,
+  "mean_perception_ms": 218.9488714405646,
+  "control_hz": 4.776241175010805,
+  "model": "runs\\ppo_airsim_finetuned\\final.zip",
+  "depth_type": "planar",
+  "vehicle": "Drone1"
+}

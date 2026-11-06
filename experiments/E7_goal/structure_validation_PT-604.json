@@ -1,0 +1,30 @@
+{
+  "id": "PT-604",
+  "chain": [
+    "PT-601",
+    "PT-602",
+    "PT-604"
+  ],
+  "root_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+  "changed_equals_chain_union": true,
+  "values_equal_last_patch": true,
+  "n_unique_changed": 888,
+  "actor_fraction": 0.040562762653023936,
+  "within_5pct_budget": true,
+  "critic_bit_identical": true,
+  "log_std_bit_identical": true,
+  "roundtrip_actions_identical": true,
+  "a1_drift_vs_original_raw": {
+    "mean_abs": 0.002044565277174115,
+    "p99_abs": 0.0078853415325284,
+    "max_abs": 0.08569598197937012,
+    "mean_signed": 0.00017192472296301275
+  },
+  "a1_drift_vs_PT601_raw": {
+    "mean_abs": 0.001527300220914185,
+    "p99_abs": 0.0057375431060791016,
+    "max_abs": 0.08076620101928711,
+    "mean_signed": 8.212290413212031e-05
+  },
+  "n_states": 61703
+}

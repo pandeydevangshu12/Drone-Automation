@@ -1,0 +1,36 @@
+{
+  "experiment": "E4 - combined and graded gradient-free edits of action_net (multi-patch)",
+  "registered": "2026-11-04, before any E4 candidate was generated or evaluated",
+  "parent": {"path": "runs/ppo_avoid_dr/final.zip",
+             "sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9"},
+  "diagnostic": "DX-001",
+  "selection_history": "Units {59,83,48,31} were selected on DEV seeds (Phase 2). The E4 design (combine forward-row edits, graded scaling, half-strength yaw) was chosen after seeing E3 HOLDOUT results (seeds 10000-10199). Therefore E4 is evaluated on a FRESH split, test2 = seeds 20000-20199, never used before.",
+  "candidates": {
+    "PT-201": "forward row x0 for u in {59,83,48,31} (4 params)",
+    "PT-202": "forward row x0.5 for u in {59,83,48,31} (4 params)",
+    "PT-203": "forward row x(-0.5) for u in {59,83,48,31} (4 params; sign flip = stronger braking, exploratory)",
+    "PT-204": "forward row x0 for u in {59,83,48} (3 params)",
+    "PT-205": "both rows x0.5 for u in {59,83,48,31} (8 params; half-strength yaw contribution)",
+    "PT-206": "both rows x0.5 for u in {83,31} (4 params; the two largest E3 whole-column gains)"
+  },
+  "random_controls": {
+    "family_A": {"ids": "PT-301..PT-320", "definition": "4 layer-2 units drawn without replacement from units not in {59,83,48,31}; forward row x0. Size/type match: PT-201, PT-204.", "rng": "numpy default_rng(20261105)"},
+    "family_B": {"ids": "PT-321..PT-340", "definition": "4 layer-2 units drawn as above; both rows x0.5. Size/type match: PT-202, PT-203, PT-205, PT-206.", "rng": "numpy default_rng(20261106)"},
+    "evaluated_on": "target cells only"
+  },
+  "evaluation": {
+    "split": "test2", "seeds": "20000..20199", "episodes_per_cell": 200, "deterministic": true,
+    "target_cells_airsim_dyn": ["layouts:single", "layouts:slalom", "layouts:gap_narrow", "arena:level3", "arena:level4"],
+    "other_cells_airsim_dyn": ["layouts:offset1", "layouts:offset2", "layouts:gap_wide", "layouts:cluster", "layouts:cluster_rand", "arena:level0", "arena:level1", "arena:level2"],
+    "train_cells": ["arena:level0", "arena:level1", "arena:level2", "arena:level3", "arena:level4", "layouts:single", "layouts:offset1", "layouts:offset2", "layouts:gap_wide", "layouts:gap_narrow", "layouts:slalom", "layouts:cluster", "layouts:cluster_rand"]
+  },
+  "synthetic_gate": {
+    "G1_improves_target": "Pooled airsim_dyn target-cell success higher than the parent, exact McNemar two-sided p < 0.01/6 (Bonferroni over 6 candidates).",
+    "G2_beats_random_edits": "Pooled target improvement exceeds ALL 20 random controls of the matched family (A for PT-201/204, B for PT-202/203/205/206).",
+    "G3_no_regression_train": "No train-dynamics cell decreases with exact McNemar p < 0.05, and pooled train success drops by at most 1.0 pp.",
+    "G4_no_regression_other_dyn": "No other airsim_dyn cell decreases with exact McNemar p < 0.05.",
+    "pass": "G1 and G2 and G3 and G4 -> passed_synthetic_gate (not accepted)."
+  },
+  "airsim_confirmation": "Unchanged from E3: at most one passing candidate (largest pooled target gain) goes to AirSim, 20 eps x 7 scenarios, with the same acceptance rule (pooled single+gap_narrow+slalom > E0 6/60, one-sided Fisher p < 0.05; no scenario loses > 3 successes; sim faults < 10%). Requires the user to confirm Blocks is free.",
+  "claims_scope": "AirSim improvements are reported as compensating a vehicle-dynamics deployment gap, not repairing a training-environment defect."
+}

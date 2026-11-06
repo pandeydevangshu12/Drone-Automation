@@ -1,0 +1,2560 @@
+{
+  "patch_id": "PT-604",
+  "parent": "C:\\drone_test\\checkpoints\\candidates\\PT-602.zip",
+  "parent_sha256": "bff4399f63eeccf9209848ff45f37293f12f55a0b10d31b38c5c4ae967ba703e",
+  "candidate": "C:\\drone_test\\checkpoints\\candidates\\PT-604.zip",
+  "candidate_sha256": "24d37c8a4b10c4cca4a4c0eb9a001a420388163dda3644fab669159ba8c12a82",
+  "created": "2026-11-04 23:54:50",
+  "n_changed": 297,
+  "actor_params": 21892,
+  "pct_actor_changed": 1.3566599671112736,
+  "diagnostic_id": "DX-002",
+  "hypothesis": "Goal brake gated by a sharp AND(goal distance < ~3.3 m, speed > 0.5 m/s): brake orbiting/fast approaches near the goal, never brake a slow or stopped drone.",
+  "gradient_free": true,
+  "edits": [
+    {
+      "tensor": "mlp_extractor.policy_net.0.weight",
+      "index": [
+        42,
+        34
+      ],
+      "old_value": -6.0,
+      "new_value": -40.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.0.weight",
+      "index": [
+        73,
+        0
+      ],
+      "old_value": -0.30721062421798706,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.0.weight",
+      "index": [
+        73,
+        1
+      ],
+      "old_value": -0.19490420818328857,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.0.weight",
+      "index": [
+        73,
+        2
+      ],
+      "old_value": -0.3243933320045471,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.0.weight",
+      "index": [
+        73,
+        3
+      ],
+      "old_value": -0.22608686983585358,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.0.weight",
+      "index": [
+        73,
+        4
+      ],
+      "old_value": 0.12970030307769775,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.0.weight",
+      "index": [
+        73,
+        5
+      ],
+      "old_value": -0.17636702954769135,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.0.weight",
+      "index": [
+        73,
+        6
+      ],
+      "old_value": -0.06807730346918106,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.0.weight",
+      "index": [
+        73,
+        7
+      ],
+      "old_value": -0.18501940369606018,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.0.weight",
+      "index": [
+        73,
+        8
+      ],
+      "old_value": -0.40942129492759705,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.0.weight",
+      "index": [
+        73,
+        9
+      ],
+      "old_value": -0.2602846920490265,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.0.weight",
+      "index": [
+        73,
+        10
+      ],
+      "old_value": -0.05847407132387161,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.0.weight",
+      "index": [
+        73,
+        11
+      ],
+      "old_value": -0.07722881436347961,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.0.weight",
+      "index": [
+        73,
+        12
+      ],
+      "old_value": -0.3172299563884735,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.0.weight",
+      "index": [
+        73,
+        13
+      ],
+      "old_value": -0.3848349153995514,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.0.weight",
+      "index": [
+        73,
+        14
+      ],
+      "old_value": -0.19632408022880554,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.0.weight",
+      "index": [
+        73,
+        15
+      ],
+      "old_value": -0.17677803337574005,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.0.weight",
+      "index": [
+        73,
+        16
+      ],
+      "old_value": -0.27889981865882874,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.0.weight",
+      "index": [
+        73,
+        17
+      ],
+      "old_value": -0.09171173721551895,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.0.weight",
+      "index": [
+        73,
+        18
+      ],
+      "old_value": -0.09312926977872849,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.0.weight",
+      "index": [
+        73,
+        19
+      ],
+      "old_value": -0.19490943849086761,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.0.weight",
+      "index": [
+        73,
+        20
+      ],
+      "old_value": -0.31707778573036194,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.0.weight",
+      "index": [
+        73,
+        21
+      ],
+      "old_value": -0.4328696131706238,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.0.weight",
+      "index": [
+        73,
+        22
+      ],
+      "old_value": -0.4009391665458679,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.0.weight",
+      "index": [
+        73,
+        23
+      ],
+      "old_value": -0.3074159622192383,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.0.weight",
+      "index": [
+        73,
+        24
+      ],
+      "old_value": -0.2759205400943756,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.0.weight",
+      "index": [
+        73,
+        25
+      ],
+      "old_value": -0.37791216373443604,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.0.weight",
+      "index": [
+        73,
+        26
+      ],
+      "old_value": -0.3307691216468811,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.0.weight",
+      "index": [
+        73,
+        27
+      ],
+      "old_value": -0.1949261873960495,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.0.weight",
+      "index": [
+        73,
+        28
+      ],
+      "old_value": 0.11439298838376999,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.0.weight",
+      "index": [
+        73,
+        29
+      ],
+      "old_value": -0.09705648571252823,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.0.weight",
+      "index": [
+        73,
+        30
+      ],
+      "old_value": -0.08859296888113022,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.0.weight",
+      "index": [
+        73,
+        31
+      ],
+      "old_value": -0.026990752667188644,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.0.weight",
+      "index": [
+        73,
+        32
+      ],
+      "old_value": -0.22979997098445892,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.0.weight",
+      "index": [
+        73,
+        33
+      ],
+      "old_value": 0.043230537325143814,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.0.weight",
+      "index": [
+        73,
+        34
+      ],
+      "old_value": -0.27360260486602783,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.0.weight",
+      "index": [
+        73,
+        35
+      ],
+      "old_value": -0.6025097966194153,
+      "new_value": 15.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.0.weight",
+      "index": [
+        73,
+        36
+      ],
+      "old_value": 0.22666066884994507,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.0.weight",
+      "index": [
+        73,
+        37
+      ],
+      "old_value": 0.052151452749967575,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.0.weight",
+      "index": [
+        73,
+        38
+      ],
+      "old_value": 0.2630574405193329,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.0.bias",
+      "index": [
+        42
+      ],
+      "old_value": 1.0499999523162842,
+      "new_value": 7.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.0.bias",
+      "index": [
+        73
+      ],
+      "old_value": -0.25017550587654114,
+      "new_value": -2.5
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        0,
+        73
+      ],
+      "old_value": 0.22553372383117676,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        1,
+        73
+      ],
+      "old_value": 0.1978640854358673,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        2,
+        73
+      ],
+      "old_value": -0.024003606289625168,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        3,
+        73
+      ],
+      "old_value": -0.11381413042545319,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        4,
+        73
+      ],
+      "old_value": 0.4163951575756073,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        6,
+        73
+      ],
+      "old_value": -0.06460033357143402,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        7,
+        73
+      ],
+      "old_value": -0.02722739242017269,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        8,
+        73
+      ],
+      "old_value": -0.05450353026390076,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        9,
+        73
+      ],
+      "old_value": 0.18293151259422302,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        10,
+        73
+      ],
+      "old_value": 0.012052375823259354,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        11,
+        73
+      ],
+      "old_value": 0.05131559073925018,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        12,
+        73
+      ],
+      "old_value": -0.12215167284011841,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        13,
+        73
+      ],
+      "old_value": -0.1695556789636612,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        14,
+        73
+      ],
+      "old_value": -0.009221217595040798,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        15,
+        73
+      ],
+      "old_value": 0.11992845684289932,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        16,
+        73
+      ],
+      "old_value": -0.19773995876312256,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        17,
+        73
+      ],
+      "old_value": 0.13986709713935852,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        18,
+        73
+      ],
+      "old_value": 0.11283133178949356,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        19,
+        73
+      ],
+      "old_value": -0.09879960119724274,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        20,
+        73
+      ],
+      "old_value": 0.3099514842033386,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        21,
+        73
+      ],
+      "old_value": -0.1870584934949875,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        22,
+        73
+      ],
+      "old_value": -0.13191211223602295,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        23,
+        73
+      ],
+      "old_value": -0.1835118681192398,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        24,
+        73
+      ],
+      "old_value": 0.09866213798522949,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        25,
+        73
+      ],
+      "old_value": 0.022376317530870438,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        26,
+        73
+      ],
+      "old_value": 0.20592577755451202,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        27,
+        73
+      ],
+      "old_value": 0.09532546252012253,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        28,
+        73
+      ],
+      "old_value": 0.0424160435795784,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        29,
+        73
+      ],
+      "old_value": 0.1867055892944336,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        30,
+        73
+      ],
+      "old_value": -0.20171527564525604,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        31,
+        73
+      ],
+      "old_value": 0.24760641157627106,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        32,
+        73
+      ],
+      "old_value": 0.06033813953399658,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        33,
+        73
+      ],
+      "old_value": 0.09469390660524368,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        34,
+        73
+      ],
+      "old_value": -0.08662965893745422,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        35,
+        73
+      ],
+      "old_value": 0.1468239575624466,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        36,
+        73
+      ],
+      "old_value": -0.1099880039691925,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        37,
+        73
+      ],
+      "old_value": 0.07572531700134277,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        38,
+        73
+      ],
+      "old_value": 0.12205260992050171,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        39,
+        73
+      ],
+      "old_value": -0.1041376143693924,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        40,
+        73
+      ],
+      "old_value": 0.10658815503120422,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        41,
+        73
+      ],
+      "old_value": 0.0201726071536541,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        42,
+        73
+      ],
+      "old_value": 0.1786375790834427,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        43,
+        73
+      ],
+      "old_value": 0.19343052804470062,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        44,
+        73
+      ],
+      "old_value": -0.2677108645439148,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        45,
+        73
+      ],
+      "old_value": -0.22011855244636536,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        46,
+        73
+      ],
+      "old_value": 0.09590577334165573,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        47,
+        73
+      ],
+      "old_value": -0.17297202348709106,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        48,
+        73
+      ],
+      "old_value": -0.07976983487606049,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        49,
+        73
+      ],
+      "old_value": -0.15174047648906708,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        50,
+        73
+      ],
+      "old_value": 0.15496724843978882,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        51,
+        73
+      ],
+      "old_value": -0.16828112304210663,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        52,
+        73
+      ],
+      "old_value": 0.2541557252407074,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        53,
+        73
+      ],
+      "old_value": 0.17020617425441742,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        54,
+        73
+      ],
+      "old_value": -0.23100091516971588,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        55,
+        73
+      ],
+      "old_value": -0.23883846402168274,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        56,
+        73
+      ],
+      "old_value": 0.07797151803970337,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        57,
+        73
+      ],
+      "old_value": -0.1097540631890297,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        58,
+        73
+      ],
+      "old_value": -0.2015043944120407,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        59,
+        73
+      ],
+      "old_value": -0.13658636808395386,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        60,
+        73
+      ],
+      "old_value": -0.11989298462867737,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        61,
+        73
+      ],
+      "old_value": 0.012751325033605099,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        62,
+        73
+      ],
+      "old_value": -0.14238899946212769,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        63,
+        73
+      ],
+      "old_value": -0.27466100454330444,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        64,
+        73
+      ],
+      "old_value": -0.21776367723941803,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        65,
+        73
+      ],
+      "old_value": 0.17192015051841736,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        66,
+        73
+      ],
+      "old_value": 0.1377810835838318,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        67,
+        73
+      ],
+      "old_value": -0.08361028879880905,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        68,
+        73
+      ],
+      "old_value": -0.10478130728006363,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        69,
+        73
+      ],
+      "old_value": 0.2526714503765106,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        70,
+        73
+      ],
+      "old_value": 0.00637152511626482,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        71,
+        73
+      ],
+      "old_value": 0.014190752990543842,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        72,
+        73
+      ],
+      "old_value": -0.1382814198732376,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        73,
+        73
+      ],
+      "old_value": 0.06707091629505157,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        74,
+        73
+      ],
+      "old_value": 0.01661883480846882,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        75,
+        73
+      ],
+      "old_value": 0.043986350297927856,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        76,
+        73
+      ],
+      "old_value": -0.15164263546466827,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        77,
+        73
+      ],
+      "old_value": 0.45583048462867737,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        78,
+        73
+      ],
+      "old_value": 0.01781940460205078,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        79,
+        73
+      ],
+      "old_value": 0.2747843861579895,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        80,
+        73
+      ],
+      "old_value": -0.11954676359891891,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        81,
+        73
+      ],
+      "old_value": -0.005434381775557995,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        82,
+        73
+      ],
+      "old_value": 0.09431436657905579,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        83,
+        73
+      ],
+      "old_value": -0.31522583961486816,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        84,
+        73
+      ],
+      "old_value": 0.17965970933437347,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        85,
+        73
+      ],
+      "old_value": 0.05193058028817177,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        86,
+        73
+      ],
+      "old_value": 0.050119366496801376,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        87,
+        73
+      ],
+      "old_value": 0.055273160338401794,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        88,
+        73
+      ],
+      "old_value": -0.05864386633038521,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        89,
+        73
+      ],
+      "old_value": 0.03699294105172157,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        90,
+        73
+      ],
+      "old_value": -0.07666875422000885,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        91,
+        73
+      ],
+      "old_value": -0.10804858058691025,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        92,
+        73
+      ],
+      "old_value": -0.02170330099761486,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        93,
+        73
+      ],
+      "old_value": -0.12963996827602386,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        94,
+        73
+      ],
+      "old_value": 0.09911638498306274,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        95,
+        73
+      ],
+      "old_value": -0.14528177678585052,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        96,
+        73
+      ],
+      "old_value": 0.004419571254402399,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        97,
+        42
+      ],
+      "old_value": 5.0,
+      "new_value": 4.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        97,
+        73
+      ],
+      "old_value": 0.0,
+      "new_value": 4.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        98,
+        73
+      ],
+      "old_value": -0.09109780937433243,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        99,
+        73
+      ],
+      "old_value": -0.05288653448224068,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        100,
+        73
+      ],
+      "old_value": 0.2255782186985016,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        101,
+        73
+      ],
+      "old_value": 0.10487351566553116,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        102,
+        73
+      ],
+      "old_value": -0.13286909461021423,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        103,
+        73
+      ],
+      "old_value": -0.11287366598844528,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        104,
+        73
+      ],
+      "old_value": -0.2563450336456299,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        105,
+        73
+      ],
+      "old_value": 0.12504789233207703,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        106,
+        73
+      ],
+      "old_value": 0.12190257757902145,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        107,
+        73
+      ],
+      "old_value": -0.08407612890005112,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        108,
+        73
+      ],
+      "old_value": -0.1583012193441391,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        109,
+        73
+      ],
+      "old_value": 0.23821964859962463,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        110,
+        73
+      ],
+      "old_value": -0.12936937808990479,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        111,
+        73
+      ],
+      "old_value": 0.12405213713645935,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        112,
+        73
+      ],
+      "old_value": 0.10597418993711472,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        113,
+        73
+      ],
+      "old_value": 0.07828804105520248,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        114,
+        73
+      ],
+      "old_value": 0.14834731817245483,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        115,
+        73
+      ],
+      "old_value": 0.2035490870475769,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        116,
+        73
+      ],
+      "old_value": 0.34995993971824646,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        117,
+        73
+      ],
+      "old_value": -0.12110217660665512,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        118,
+        73
+      ],
+      "old_value": 0.056618768721818924,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        119,
+        73
+      ],
+      "old_value": 0.03274228423833847,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        120,
+        73
+      ],
+      "old_value": 0.1323745846748352,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        121,
+        73
+      ],
+      "old_value": 0.08266103267669678,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        122,
+        73
+      ],
+      "old_value": -0.08889126777648926,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        123,
+        73
+      ],
+      "old_value": -0.2391861379146576,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        124,
+        73
+      ],
+      "old_value": 0.10710146278142929,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        125,
+        73
+      ],
+      "old_value": -0.025812659412622452,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        126,
+        73
+      ],
+      "old_value": -0.07244447618722916,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.weight",
+      "index": [
+        127,
+        73
+      ],
+      "old_value": -0.008182195015251637,
+      "new_value": 0.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        0
+      ],
+      "old_value": -0.757778525352478,
+      "new_value": -0.9831814169883728
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        1
+      ],
+      "old_value": -0.2865038514137268,
+      "new_value": -0.4842531681060791
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        2
+      ],
+      "old_value": 0.5847775936126709,
+      "new_value": 0.6087672710418701
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        3
+      ],
+      "old_value": -0.31459707021713257,
+      "new_value": -0.20084895193576813
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        4
+      ],
+      "old_value": -0.20620475709438324,
+      "new_value": -0.6223583817481995
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        6
+      ],
+      "old_value": 0.06945045292377472,
+      "new_value": 0.1340133249759674
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        7
+      ],
+      "old_value": -0.47807323932647705,
+      "new_value": -0.4508616328239441
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        8
+      ],
+      "old_value": 0.2424459457397461,
+      "new_value": 0.2969178557395935
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        9
+      ],
+      "old_value": 0.44999784231185913,
+      "new_value": 0.2671724259853363
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        10
+      ],
+      "old_value": -0.09177625179290771,
+      "new_value": -0.10382163524627686
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        11
+      ],
+      "old_value": 0.11704251915216446,
+      "new_value": 0.06575669348239899
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        12
+      ],
+      "old_value": 0.7888450622558594,
+      "new_value": 0.9109258651733398
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        13
+      ],
+      "old_value": 0.01631752960383892,
+      "new_value": 0.18577486276626587
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        14
+      ],
+      "old_value": -0.2074880748987198,
+      "new_value": -0.1982721984386444
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        15
+      ],
+      "old_value": -0.5638394355773926,
+      "new_value": -0.6836983561515808
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        16
+      ],
+      "old_value": 0.0011168643832206726,
+      "new_value": 0.1987421214580536
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        17
+      ],
+      "old_value": -0.015919074416160583,
+      "new_value": -0.1557050496339798
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        18
+      ],
+      "old_value": 0.4820956587791443,
+      "new_value": 0.3693297803401947
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        19
+      ],
+      "old_value": 0.1801750361919403,
+      "new_value": 0.2789173424243927
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        20
+      ],
+      "old_value": -0.5976859927177429,
+      "new_value": -0.907457709312439
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        21
+      ],
+      "old_value": 0.3336096405982971,
+      "new_value": 0.5205596685409546
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        22
+      ],
+      "old_value": 0.5446356534957886,
+      "new_value": 0.6764712333679199
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        23
+      ],
+      "old_value": 0.6028642058372498,
+      "new_value": 0.7862696647644043
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        24
+      ],
+      "old_value": 0.5154843330383301,
+      "new_value": 0.41687941551208496
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        25
+      ],
+      "old_value": 0.23756834864616394,
+      "new_value": 0.21520501375198364
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        26
+      ],
+      "old_value": -0.29092472791671753,
+      "new_value": -0.49673107266426086
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        27
+      ],
+      "old_value": -0.2588222324848175,
+      "new_value": -0.35409241914749146
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        28
+      ],
+      "old_value": -0.4575032591819763,
+      "new_value": -0.4998947083950043
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        29
+      ],
+      "old_value": 0.11744508147239685,
+      "new_value": -0.06915222108364105
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        30
+      ],
+      "old_value": -0.22275543212890625,
+      "new_value": -0.0211571604013443
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        31
+      ],
+      "old_value": -0.30491936206817627,
+      "new_value": -0.5523821711540222
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        32
+      ],
+      "old_value": 0.034151919186115265,
+      "new_value": -0.026151224970817566
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        33
+      ],
+      "old_value": 0.15702787041664124,
+      "new_value": 0.062388889491558075
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        34
+      ],
+      "old_value": 0.1368522047996521,
+      "new_value": 0.22343161702156067
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        35
+      ],
+      "old_value": -0.6691028475761414,
+      "new_value": -0.8158416748046875
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        36
+      ],
+      "old_value": -0.42763859033584595,
+      "new_value": -0.3177143931388855
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        37
+      ],
+      "old_value": -0.22264434397220612,
+      "new_value": -0.2983257472515106
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        38
+      ],
+      "old_value": 0.3166460394859314,
+      "new_value": 0.19466422498226166
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        39
+      ],
+      "old_value": 0.42436251044273376,
+      "new_value": 0.5284397006034851
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        40
+      ],
+      "old_value": -0.16180875897407532,
+      "new_value": -0.26833510398864746
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        41
+      ],
+      "old_value": -0.7453494071960449,
+      "new_value": -0.7655103206634521
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        42
+      ],
+      "old_value": -0.3472926616668701,
+      "new_value": -0.525826632976532
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        43
+      ],
+      "old_value": -0.24779382348060608,
+      "new_value": -0.4411121606826782
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        44
+      ],
+      "old_value": 0.8434106707572937,
+      "new_value": 1.1109662055969238
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        45
+      ],
+      "old_value": 0.14712882041931152,
+      "new_value": 0.367119699716568
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        46
+      ],
+      "old_value": -0.43704089522361755,
+      "new_value": -0.532891035079956
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        47
+      ],
+      "old_value": 0.025185734033584595,
+      "new_value": 0.19805742800235748
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        48
+      ],
+      "old_value": 0.5381855964660645,
+      "new_value": 0.6179091930389404
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        49
+      ],
+      "old_value": 0.46596193313598633,
+      "new_value": 0.6176143884658813
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        50
+      ],
+      "old_value": -0.1437549740076065,
+      "new_value": -0.29863232374191284
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        51
+      ],
+      "old_value": 0.12561669945716858,
+      "new_value": 0.2938002347946167
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        52
+      ],
+      "old_value": -0.5753426551818848,
+      "new_value": -0.8293509483337402
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        53
+      ],
+      "old_value": -0.5007980465888977,
+      "new_value": -0.6709054708480835
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        54
+      ],
+      "old_value": 0.4094928503036499,
+      "new_value": 0.6403597593307495
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        55
+      ],
+      "old_value": 0.5761337280273438,
+      "new_value": 0.8148336410522461
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        56
+      ],
+      "old_value": -0.5113537311553955,
+      "new_value": -0.5892800092697144
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        57
+      ],
+      "old_value": 0.731593668460846,
+      "new_value": 0.8412840962409973
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        58
+      ],
+      "old_value": 0.3465964198112488,
+      "new_value": 0.5479839444160461
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        59
+      ],
+      "old_value": 0.3291172981262207,
+      "new_value": 0.46562445163726807
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        60
+      ],
+      "old_value": 0.2612292170524597,
+      "new_value": 0.3810526728630066
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        61
+      ],
+      "old_value": 0.022665992379188538,
+      "new_value": 0.00992206297814846
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        62
+      ],
+      "old_value": 0.04523400217294693,
+      "new_value": 0.18754041194915771
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        63
+      ],
+      "old_value": -0.32121556997299194,
+      "new_value": -0.04671385884284973
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        64
+      ],
+      "old_value": -0.14526750147342682,
+      "new_value": 0.07236987352371216
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        65
+      ],
+      "old_value": -0.09426822513341904,
+      "new_value": -0.26608866453170776
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        66
+      ],
+      "old_value": -0.2792869806289673,
+      "new_value": -0.4169881343841553
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        67
+      ],
+      "old_value": 0.4102584719657898,
+      "new_value": 0.4938202500343323
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        68
+      ],
+      "old_value": 0.09641025960445404,
+      "new_value": 0.20113079249858856
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        69
+      ],
+      "old_value": -0.5624810457229614,
+      "new_value": -0.8150059580802917
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        70
+      ],
+      "old_value": 0.013514425605535507,
+      "new_value": 0.007146595977246761
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        71
+      ],
+      "old_value": -0.35387808084487915,
+      "new_value": -0.3680605888366699
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        72
+      ],
+      "old_value": -0.19814082980155945,
+      "new_value": -0.059939607977867126
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        73
+      ],
+      "old_value": -0.16379092633724213,
+      "new_value": -0.23082295060157776
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        74
+      ],
+      "old_value": 0.2597159147262573,
+      "new_value": 0.24310672283172607
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        75
+      ],
+      "old_value": -0.12741687893867493,
+      "new_value": -0.17137771844863892
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        76
+      ],
+      "old_value": -0.009133413434028625,
+      "new_value": 0.14242126047611237
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        77
+      ],
+      "old_value": -0.6114361882209778,
+      "new_value": -1.067002296447754
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        78
+      ],
+      "old_value": 0.20133642852306366,
+      "new_value": 0.1835273653268814
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        79
+      ],
+      "old_value": -0.664688229560852,
+      "new_value": -0.9393132328987122
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        80
+      ],
+      "old_value": 0.03357021510601044,
+      "new_value": 0.15304765105247498
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        81
+      ],
+      "old_value": 0.524237334728241,
+      "new_value": 0.5296685695648193
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        82
+      ],
+      "old_value": -0.19122958183288574,
+      "new_value": -0.2854892611503601
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        83
+      ],
+      "old_value": 0.3229881525039673,
+      "new_value": 0.6380311250686646
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        84
+      ],
+      "old_value": -0.39358386397361755,
+      "new_value": -0.5731393694877625
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        85
+      ],
+      "old_value": 0.12194153666496277,
+      "new_value": 0.07004107534885406
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        86
+      ],
+      "old_value": 0.361960232257843,
+      "new_value": 0.31186991930007935
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        87
+      ],
+      "old_value": 0.3647627830505371,
+      "new_value": 0.3095216751098633
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        88
+      ],
+      "old_value": -0.5514124631881714,
+      "new_value": -0.49280261993408203
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        89
+      ],
+      "old_value": 0.018064800649881363,
+      "new_value": -0.01890668272972107
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        90
+      ],
+      "old_value": -0.005767643451690674,
+      "new_value": 0.07085663825273514
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        91
+      ],
+      "old_value": -0.2714330554008484,
+      "new_value": -0.16344714164733887
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        92
+      ],
+      "old_value": 0.4445456862449646,
+      "new_value": 0.466236412525177
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        93
+      ],
+      "old_value": -0.033622995018959045,
+      "new_value": 0.09594178199768066
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        94
+      ],
+      "old_value": -0.140738844871521,
+      "new_value": -0.23979774117469788
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        95
+      ],
+      "old_value": 0.5364954471588135,
+      "new_value": 0.6816929578781128
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        96
+      ],
+      "old_value": 0.07089950144290924,
+      "new_value": 0.06648249179124832
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        97
+      ],
+      "old_value": 0.0,
+      "new_value": -4.0
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        98
+      ],
+      "old_value": 0.38618940114974976,
+      "new_value": 0.4772343635559082
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        99
+      ],
+      "old_value": 0.339182585477829,
+      "new_value": 0.3920384347438812
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        100
+      ],
+      "old_value": -0.5029175281524658,
+      "new_value": -0.7283649444580078
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        101
+      ],
+      "old_value": -0.3960481882095337,
+      "new_value": -0.500860869884491
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        102
+      ],
+      "old_value": 0.24749350547790527,
+      "new_value": 0.3802855312824249
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        103
+      ],
+      "old_value": 0.09262547641992569,
+      "new_value": 0.2054336667060852
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        104
+      ],
+      "old_value": 0.1722383052110672,
+      "new_value": 0.42843466997146606
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        105
+      ],
+      "old_value": 0.13630890846252441,
+      "new_value": 0.011333547532558441
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        106
+      ],
+      "old_value": -0.1103525310754776,
+      "new_value": -0.23218441009521484
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        107
+      ],
+      "old_value": -0.09127044677734375,
+      "new_value": -0.0072430819272994995
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        108
+      ],
+      "old_value": 0.01335136592388153,
+      "new_value": 0.17156076431274414
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        109
+      ],
+      "old_value": -0.07122169435024261,
+      "new_value": -0.3093031644821167
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        110
+      ],
+      "old_value": -0.23222269117832184,
+      "new_value": -0.10292835533618927
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        111
+      ],
+      "old_value": -0.17921169102191925,
+      "new_value": -0.3031918704509735
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        112
+      ],
+      "old_value": -0.10378077626228333,
+      "new_value": -0.20969349145889282
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        113
+      ],
+      "old_value": -0.2042454481124878,
+      "new_value": -0.282488077878952
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        114
+      ],
+      "old_value": -0.09735415875911713,
+      "new_value": -0.24561543762683868
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        115
+      ],
+      "old_value": 0.04489390552043915,
+      "new_value": -0.1585371196269989
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        116
+      ],
+      "old_value": -0.2713729739189148,
+      "new_value": -0.6211299300193787
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        117
+      ],
+      "old_value": 0.3955387473106384,
+      "new_value": 0.5165706872940063
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        118
+      ],
+      "old_value": -0.14343687891960144,
+      "new_value": -0.20002281665802002
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        119
+      ],
+      "old_value": 0.31352561712265015,
+      "new_value": 0.28080230951309204
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        120
+      ],
+      "old_value": 0.512189507484436,
+      "new_value": 0.37989169359207153
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        121
+      ],
+      "old_value": -0.19588378071784973,
+      "new_value": -0.2784968614578247
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        122
+      ],
+      "old_value": -0.018939658999443054,
+      "new_value": 0.06990005075931549
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        123
+      ],
+      "old_value": 0.33898046612739563,
+      "new_value": 0.5780278444290161
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        124
+      ],
+      "old_value": -0.30492475628852844,
+      "new_value": -0.41196408867836
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        125
+      ],
+      "old_value": 0.2538428008556366,
+      "new_value": 0.2796404957771301
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        126
+      ],
+      "old_value": 0.2990961968898773,
+      "new_value": 0.37149864435195923
+    },
+    {
+      "tensor": "mlp_extractor.policy_net.2.bias",
+      "index": [
+        127
+      ],
+      "old_value": 0.0685865581035614,
+      "new_value": 0.07676400989294052
+    }
+  ]
+}

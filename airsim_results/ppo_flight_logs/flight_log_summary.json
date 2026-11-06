@@ -1,0 +1,7 @@
+{
+  "rows": 13,
+  "episodes": [
+    0
+  ],
+  "csv": "airsim_results/ppo_flight_logs\\flight_log.csv"
+}

@@ -1,0 +1,37 @@
+{
+  "kind": "llm_circuit_proposal",
+  "id": "PT-603",
+  "authored_by": {"model": "Claude Opus 5.5", "model_id": "claude-opus-5-5", "interface": "Claude Code (file-based, no API loop)",
+                  "date": "2026-11-04"},
+  "prompt": {
+    "summary": "Dev-seed revision of PT-602 within the approved plan, Step 3. PT-602 fixed goal orbiting under airsim_dyn2 (dev: single 0->67%, offset1 0->88%, offset2 37->100%) but stalled under training dynamics (single 100% timeouts).",
+    "evidence_given_to_llm": ["experiments/E7_goal/validate_PT-602_rollouts.log",
+                              "stall trace: train single seed 3 stops at d = 0.95 m (capture radius 0.8 m), v = 0, prev_a0 = -1, goal 60 deg off-axis; parent raw a0 there is only +0.5..+1.0, so the constant 3.4 brake commands a full stop and the drone spins in place for 360 steps"]
+  },
+  "parent_checkpoint": "checkpoints/candidates/PT-602.zip",
+  "parent_sha256": "bff4399f63eeccf9209848ff45f37293f12f55a0b10d31b38c5c4ae967ba703e",
+  "root_checkpoint_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+  "diagnostic_id": "DX-002",
+  "hypothesis": "Goal brake gated by AND(goal distance < 3.5 m, speed > 1 m/s): the goal gate unit J=97 also reads PT-601's speed detector K=94, so a stopped drone near the goal keeps its normal forward drive.",
+  "expected_effect": "Orbit fix of PT-602 largely kept under airsim_dyn2 (near-goal speed held at or below ~1 m/s by brake pulses); training-dynamics stalls removed.",
+  "regression_risks": ["equilibrium near-goal speed ~1 m/s gives a turn radius of ~1.1 m at a 0.9 rad/s yaw ceiling, close to the 0.8 m capture radius, so some orbits may return",
+                       "brake pulses may make the approach jerky"],
+
+  "circuit": {
+    "intended": "a0' = a0_PT601 - c * [d < d0] AND [v > 1 m/s] (smooth), c = 3.4, d0 = 3.5 m",
+    "implemented": "h2_97 = tanh(5*(h1_42 + h1_94 - 1)); a0' = a0_PT601 - 1.7*(1 + h2_97); h1_42 = tanh(-6(obs34 - 0.175)) (PT-602), h1_94 = tanh(3(obs35 - 1/3)) (PT-601)",
+    "truth_table_gate": {"near+fast": 0.999955, "near+slow": 0.000045, "far+fast": 0.000045, "far+slow": 0.0}
+  },
+
+  "reasoning": [
+    "The stall is a near-goal, near-zero-speed state, and there braking is never needed: orbiting needs speed. Gating the goal brake on speed separates the orbit states (v ~ 1.6 m/s) from the stalled states (v ~ 0).",
+    "PT-601 already computes h1_94 = tanh(3(obs35 - 1/3)), about +1 above 1 m/s and -1 below. Feeding it into the goal gate J=97 with the same weight as the proximity input (beta = 5) and a bias of -beta gives z = 5(h42 + h94 - 1): +5 when both are on, -5 when one is on, -15 when neither. The gate (1+tanh z)/2 is then 0.99996 / 0.00005 / ~0.",
+    "Cost: 2 scalar edits, no new units, nothing else touched. W1[97,94] was set to 0 by PT-602's isolation rule, so this re-adds exactly one connection.",
+    "A 1 m/s speed threshold reuses an existing unit; a lower threshold (e.g. 0.6 m/s) would need a third repurposed layer-1 unit and about 300 more edits (over the per-patch cap). Try the cheap version first; the dev rollouts will show whether the 1 m/s equilibrium is slow enough to capture."
+  ],
+
+  "explicit_edits": [
+    {"tensor": "mlp_extractor.policy_net.2.weight", "index": [97, 94], "new_value": 5.0},
+    {"tensor": "mlp_extractor.policy_net.2.bias", "index": [97], "new_value": -5.0}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "run_id": "flight_20261104T173428_158545Z_f60e3d3c",
+  "rows": 1000,
+  "episodes": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "csv": "airsim_results/ppo_flight_logs\\flight_20261104T173428_158545Z_f60e3d3c\\flight_20261104T173428_158545Z_f60e3d3c.csv"
+}

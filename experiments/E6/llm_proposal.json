@@ -1,0 +1,52 @@
+{
+  "kind": "llm_circuit_proposal",
+  "id": "PT-601",
+  "authored_by": {"model": "Claude Opus 5.5", "model_id": "claude-opus-5-5", "interface": "Claude Code (file-based, no API loop)",
+                  "date": "2026-11-04"},
+  "prompt": {
+    "summary": "User directive 'E6 preparation: LLM-guided, gradient-free construction of a speed-conditional control circuit through Weight-Space Programming' (verbatim in the Claude Code transcript 4444459b-6827-411f-9dc6-249c47d419a1.jsonl). Target behaviour a0' = a0 - c*sigmoid(k*(v - v0)), v0 = 1.0 m/s preregistered from E5a; no gradients; preserve critic and log_std; LLM must propose the numerical edits.",
+    "evidence_given_to_llm": ["docs/E5a_report.md", "experiments/E6/neuron_screen.json (EVEN dev episodes)",
+                              "obs[35] range check on dev recordings (train: [0, 1.0], airsim_dyn: [-0.225, 0.991]; frac v > 1 m/s: 0.82 train, 0.70 airsim_dyn)",
+                              "gate-shape table for (alpha, beta) in {(4,3), (3,4), (6,2), (2.4,5), (12,1)} vs sigmoid(8(v-1))"]
+  },
+  "parent_checkpoint": "runs/ppo_avoid_dr/final.zip",
+  "parent_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+
+  "circuit": {
+    "intended": "a0' = a0 - c * sigmoid(kappa * (v - v0)), v in m/s, applied to the pre-clip action_net mean; a1 unchanged",
+    "implemented": "a0' = a0 - (c/2) * (1 + tanh(beta * tanh(alpha * (obs35 - v0/3))))",
+    "path": "obs[35] -> layer-1 unit K (speed detector) -> layer-2 unit J (gate) -> action_net row 0",
+    "constants": {"v0_mps": 1.0, "kappa_per_mps": 8.0, "c": 1.0, "alpha": 3.0, "beta": 4.0, "s0": 0.3333333333333333},
+    "K_layer1_unit": 94,
+    "J_layer2_unit": 5,
+    "m_K_old_mean_output": 0.99908,
+    "m_J_old_mean_output": -0.15052
+  },
+
+  "reasoning": [
+    "Speed is obs[35] = forward ground speed / 3 m/s in all three environments, so v0 = 1.0 m/s is s0 = 1/3 in observation units.",
+    "c = 1.0: E5a measured the removed DX-001 forward contribution at median +1.00 (approach states) and +1.05 (commit states); the oracle that removed it when v > 1 m/s is the behaviour to reproduce. A constant c replaces the state-dependent oracle term; the difference is measured in validation.",
+    "kappa = 8 per m/s gives a 10-90% transition width of 0.55 m/s: smooth enough for a two-tanh circuit, sharp enough to approximate the oracle's hard step.",
+    "The tanh(beta*tanh(alpha*x)) gate matches sigmoid(kappa*3x) when alpha*beta ~ 1.5*kappa = 12. Of the shapes tabulated, (alpha, beta) = (3, 4) had max error 0.0065 with moderate weights and leaks only 0.0023*c at standstill; (2.4, 5) is slightly more accurate but needs a larger layer-2 weight. Chose (3, 4).",
+    "K = layer-1 unit 94: saturated at +0.999 (std 0.011) on 61,892 dev states; replacing it by its mean changes clipped actions by at most 0.010 (a0) and 0.008 (a1). It is effectively dead, so repurposing it costs almost nothing. (u73 and u42 are equally dead; u94 had the lowest max effect.)",
+    "J = layer-2 unit 5: replacing it by its mean changes a0 by at most 0.001 and a1 by at most 0.007, the lowest worst-case of all eligible units. u44, u79, u15 rank similarly on p99 but are excluded (Phase 2 screen hits) and have larger max effects; u69 has max a0 effect 0.125.",
+    "Before repurposing, each unit's old effect is folded into the next layer's bias at its dev-mean output (mean replacement), so the rest of the network sees the same constant it saw before. K's outgoing weights to every layer-2 unit other than J are then zeroed, and J's incoming weights from every layer-1 unit other than K are zeroed, which isolates the circuit.",
+    "a1 is not intentionally touched: action_net[1, J] = 0 and the a1 bias absorbs J's old mean contribution.",
+    "Expected side effect, stated before evaluation: because v > 1 m/s in 70-82% of states, this is in effect a speed governor (open-space cruise falls from about 3 m/s to about 1.5 m/s), not an obstacle-specific brake. Episodes will take longer; this is reported, not hidden."
+  ],
+
+  "edit_rules": {
+    "note": "Exact rules for the applier. The applier performs only the arithmetic written here, using the constants above and the parent's current values. It does not search, fit or optimise anything.",
+    "rules": [
+      "mlp_extractor.policy_net.2.bias[i] += policy_net.2.weight[i, K] * m_K   for every i != J",
+      "mlp_extractor.policy_net.0.weight[K, i] = 0 for i != 35;  mlp_extractor.policy_net.0.weight[K, 35] = alpha",
+      "mlp_extractor.policy_net.0.bias[K] = -alpha * s0",
+      "mlp_extractor.policy_net.2.weight[i, K] = 0 for i != J;  mlp_extractor.policy_net.2.weight[J, K] = beta",
+      "mlp_extractor.policy_net.2.weight[J, i] = 0 for i != K",
+      "mlp_extractor.policy_net.2.bias[J] = 0",
+      "action_net.bias[0] += action_net.weight[0, J] * m_J - c/2;  action_net.bias[1] += action_net.weight[1, J] * m_J",
+      "action_net.weight[0, J] = -c/2;  action_net.weight[1, J] = 0"
+    ],
+    "untouched": ["log_std", "all mlp_extractor.value_net.*", "value_net.*"]
+  }
+}

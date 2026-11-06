@@ -1,0 +1,27 @@
+{
+  "kind": "diagnostic",
+  "id": "DX-001",
+  "parent_checkpoint_sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+  "tier": "synthetic",
+  "observed_failure": "Late-turn collisions with obstacles under AirSim-like vehicle dynamics (and in real AirSim): the drone is still commanding >50% forward speed at contact.",
+  "evidence": [
+    {"type": "measured", "source": "experiments/E0_baseline/airsim/airsim_metrics.csv", "statement": "Real AirSim, 20 eps each: single 0% success (20/20 collisions), gap_narrow 20%, slalom 10%, cluster 0%."},
+    {"type": "measured", "source": "experiments/E2_diagnostics/failure_classes.csv", "statement": "All AirSim collisions in single, gap_narrow and slalom, and 14/20 in cluster, are class collision_late_turn (mean a0 > 0 over the last 3 steps)."},
+    {"type": "measured", "source": "experiments/E2_diagnostics/synthetic_airsim_dyn/synthetic_metrics_dev.csv", "statement": "Synthetic airsim_dyn reproduces it: single 6% success, gap_narrow 0%, cluster 0%, arena level4 47.5% (vs 97.5% under training dynamics)."},
+    {"type": "measured", "source": "experiments/E2_diagnostics/policy_diagnostics.json#speed_profile", "statement": "Commanded a0 by min depth (train dynamics): +0.91 at 6-8 m, +0.56 at 2.5-3 m, +0.33 at 1.5-2 m, +0.04 at 1-1.5 m."},
+    {"type": "measured", "source": "docs/phase2_report.md#2", "statement": "AirSim velocity follows commands with a world-frame lag tau ~1.1 s (vs 0.3 s in training); collisions register at ~0.76-0.81 m from the obstacle surface."},
+    {"type": "measured", "source": "experiments/E2_diagnostics/policy_diagnostics.json#ablation_rollouts", "statement": "Dev seeds, n=100: zeroing layer-2 unit 59 / 31 / 83 / 48 raises airsim_dyn single success from 6% to 33% / 37% / 33% / 28% with train level4 unchanged (97%); no unit changes airsim_dyn cluster (0%)."}
+  ],
+  "hypotheses": [
+    {"type": "hypothesis", "statement": "The braking schedule learned for 0.3 s-response dynamics starts too late for 1.1 s momentum; several layer-2 units (59, 31, 83, 48) push forward speed up in the 1-2.5 m clearance band, and reducing their contribution to action_net row 0 (forward) makes the drone brake earlier.", "confidence": "medium", "locations": ["action_net.weight[0,59]", "action_net.weight[0,31]", "action_net.weight[0,83]", "action_net.weight[0,48]", "action_net.weight[1,*] (same columns, yaw row)"], "would_falsify": "On HOLDOUT seeds, the edit does not improve airsim_dyn single beyond its 95% CI, or a random edit of the same size improves it equally."},
+    {"type": "hypothesis", "statement": "Part of the benefit of zeroing a unit may come through the yaw row (turning earlier) rather than the forward row; editing only row 0 (forward) isolates the braking explanation.", "confidence": "low", "locations": ["action_net.weight[0,u] vs action_net.weight[1,u]"], "would_falsify": "A row-0-only edit gives the same effect as zeroing both rows -> the yaw contribution is irrelevant; if row-1-only gives the effect, the braking hypothesis is wrong."},
+    {"type": "hypothesis", "statement": "Cluster failures are not fixable by speed modulation from a single unit (route choice / boxed-in states).", "confidence": "medium", "locations": ["policy_net layer 1/2 (distributed)"], "would_falsify": "Any sparse edit lifts airsim_dyn cluster above 10% on holdout seeds."}
+  ],
+  "proposed_experiments": [
+    {"description": "E3a: for each u in {59,31,83,48}, candidates (i) zero both action_net weights of column u, (ii) zero only the forward-row weight action_net.weight[0,u], (iii) zero only the yaw-row weight action_net.weight[1,u]. Evaluate on holdout seeds (10000+), 200 eps per cell, airsim_dyn + train, all layouts + arena levels.", "expected_outcome": "(i) and (ii) improve airsim_dyn single/slalom/gap_narrow; (iii) does not. Train-dynamics results unchanged within CI.", "regression_risks": ["more timeouts if the drone becomes too slow", "arena level 3-4 under train dynamics could degrade", "goal-orbit rate may change"]},
+    {"description": "E3b controls: 20 random 2-weight edits (random layer-2 column, same zeroing) on the same holdout cells.", "expected_outcome": "Random edits are centred on zero effect; the hypothesis-driven edits lie outside the random-edit distribution.", "regression_risks": []},
+    {"description": "E3c: the best E3a candidate that passes the pre-registered synthetic gate is evaluated in real AirSim (20 eps x 7 scenarios), compared with E0.", "expected_outcome": "Fewer late-turn collisions on single/gap_narrow/slalom; the orbit mode is unlikely to be fixed.", "regression_risks": ["gap_wide success could drop", "new timeouts"]}
+  ],
+  "insufficient_evidence": false,
+  "notes": "Claims about AirSim are about compensating a deployment dynamics gap, not repairing a defect learned in the training environment. Unit selection used dev seeds; all acceptance decisions use holdout seeds."
+}

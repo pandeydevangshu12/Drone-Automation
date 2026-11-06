@@ -1,0 +1,144 @@
+{
+  "experiment_id": "E0",
+  "date": "2026-11-04",
+  "model": "runs/ppo_avoid_dr/final.zip",
+  "sha256": "844eb30af0ac8b0585860eb9c86a5228ec5078fc20f973f8d6547e94a06df9b9",
+  "deterministic": true,
+  "tiers": {
+    "synthetic": {
+      "status": "complete",
+      "episodes_per_cell": 200,
+      "splits": {
+        "dev": "seeds 0-199",
+        "holdout": "seeds 10000-10199"
+      },
+      "conditions": {
+        "train": "10 Hz, training sensor model",
+        "rate5hz": "action repeat 2 (approx. AirSim 4-5 Hz)"
+      },
+      "files": [
+        "synthetic/synthetic_metrics_dev.csv",
+        "synthetic/synthetic_metrics_holdout.csv",
+        "synthetic/synthetic_episodes_*.csv",
+        "synthetic/trajectories/*.npz"
+      ]
+    },
+    "airsim": {
+      "status": "complete",
+      "date": "2026-11-04",
+      "episodes_per_scenario": 20,
+      "max_steps": 200,
+      "deterministic": true,
+      "control_hz_range": [
+        2.96,
+        4.8
+      ],
+      "results": {
+        "cluster": {
+          "valid": 20,
+          "success": 0.0,
+          "ci95": [
+            0.0,
+            0.161
+          ],
+          "collision": 1.0,
+          "timeout": 0.0,
+          "sim_faults": ""
+        },
+        "gap_narrow": {
+          "valid": 20,
+          "success": 0.2,
+          "ci95": [
+            0.081,
+            0.416
+          ],
+          "collision": 0.8,
+          "timeout": 0.0,
+          "sim_faults": ""
+        },
+        "gap_wide": {
+          "valid": 20,
+          "success": 0.9,
+          "ci95": [
+            0.699,
+            0.972
+          ],
+          "collision": 0.0,
+          "timeout": 0.1,
+          "sim_faults": ""
+        },
+        "offset1": {
+          "valid": 17,
+          "success": 0.0,
+          "ci95": [
+            0.0,
+            0.184
+          ],
+          "collision": 0.0,
+          "timeout": 1.0,
+          "sim_faults": "17:altitude_loss;18:grounded_start;19:grounded_start"
+        },
+        "offset2": {
+          "valid": 20,
+          "success": 0.05,
+          "ci95": [
+            0.009,
+            0.236
+          ],
+          "collision": 0.0,
+          "timeout": 0.95,
+          "sim_faults": ""
+        },
+        "single": {
+          "valid": 20,
+          "success": 0.0,
+          "ci95": [
+            0.0,
+            0.161
+          ],
+          "collision": 1.0,
+          "timeout": 0.0,
+          "sim_faults": ""
+        },
+        "slalom": {
+          "valid": 20,
+          "success": 0.1,
+          "ci95": [
+            0.028,
+            0.301
+          ],
+          "collision": 0.9,
+          "timeout": 0.0,
+          "sim_faults": ""
+        }
+      },
+      "data_integrity": [
+        "Two eval processes drove the same simulator concurrently twice (~15:12 and ~15:33). Affected: offset1 episodes 17-19 (excluded), the first offset2 run (discarded; kept in airsim_offset2_contaminated_concurrent_runs/), and single/eval.log+build.log (overwritten; single results/diagnostics/trajectories are from the clean 14:55 run).",
+        "offset2 rerun alone at 15:55. A lock file now prevents concurrent evals."
+      ],
+      "failure_modes": {
+        "late_turn_collision": "single 20/20, cluster 20/20, gap_narrow 16/20 (always the right/east pillar). Policy holds full forward speed and turns hard only at ~1.6 m.",
+        "goal_orbit": "offset1 17/17 valid, offset2 19/20, gap_wide 2/20: reaches 1-3 m from goal and circles until the 200-step limit.",
+        "orbit_into_nearby_pillar": "slalom 18/20 collide with the last pillar (~3 m from goal)."
+      },
+      "measured_dynamics": {
+        "step_period_s": 0.25,
+        "achieved_over_commanded_yaw_rate": 0.37,
+        "velocity_heading_slip_deg": {
+          "mean": 5.3,
+          "max": 22.1
+        },
+        "collision_registered_at_surface_clearance_m": "0.76-0.81 (median per scenario); trained collision radius 0.3 (DR 0.5)"
+      }
+    }
+  },
+  "findings": [
+    "Level-4 dev result (97.5% / 1.5% coll / 1.0% timeout / 51.1 steps) reproduces stress_dr1.csv exactly -> that file was produced by this model.",
+    "single/offset1/offset2/gap_wide/gap_narrow/slalom replicas: 100% in both splits and both conditions.",
+    "cluster (fixed seed-0 layout, same as AirSim): 56.5% dev / 66.0% holdout at 10 Hz; 42.5% / 47.0% at 5 Hz. Dominant failure: collision.",
+    "cluster_rand (unseen layouts): 88.0% / 86.5% at 10 Hz; 74.0% / 77.0% at 5 Hz.",
+    "Halving control rate costs ~10-15 points in clutter but nothing on simple layouts; it does not reproduce the AirSim single/offset failures or goal orbiting.",
+    "AirSim and synthetic disagree sharply on the same layouts (e.g. single 0% vs 100%); synthetic rate5hz does not reproduce this, so the gap is vehicle dynamics/size, not control rate alone."
+  ],
+  "never_merge_with": "AirSim results; hybrid_synthetic_benchmark (scripted controller)"
+}
